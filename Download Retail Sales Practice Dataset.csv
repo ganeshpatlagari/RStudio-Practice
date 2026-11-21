@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,Product,Category,Quantity,UnitPrice,DiscountPct,Region,SalesChannel,PaymentMethod,OrderStatus
+ORD0001,2025-04-25,C0036,Phone,Electronics,1,1113.1,0,Manchester,Marketplace,Card,Cancelled
+ORD0002,2025-04-30,C0130,Pen Pack,Stationery,1,47.61,0,London,Marketplace,PayPal,Returned
+ORD0003,2025-05-23,C0208,Water Bottle,Accessories,7,333.0,10,London,Online,Bank Transfer,Completed
+ORD0004,2025-06-22,C0027,Chair,Furniture,3,325.32,20,Manchester,Store,Card,Completed
+ORD0005,2025-08-24,C0138,Notebook,Stationery,5,1211.27,15,Manchester,Store,Card,Cancelled
+ORD0006,2025-02-05,C0012,Chair,Furniture,6,867.3,15,Leeds,Store,Card,Completed
+ORD0007,2025-07-06,C0042,Phone,Electronics,7,419.13,15,Glasgow,Store,PayPal,Returned
+ORD0008,2025-10-01,C0187,Chair,Furniture,2,914.87,0,Leeds,Online,Bank Transfer,Pending
+ORD0009,2025-01-29,C0059,Chair,Furniture,4,1027.87,20,London,Store,Bank Transfer,Completed
+ORD0010,2025-06-11,C0055,Phone,Electronics,4,1369.96,10,Cardiff,Store,Bank Transfer,Completed
+ORD0011,2025-10-03,C0068,Chair,Furniture,3,372.2,10,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0012,2025-01-25,C0221,Desk,Furniture,3,765.76,0,Manchester,Online,PayPal,Returned
+ORD0013,2025-08-28,C0136,Pen Pack,Stationery,2,579.0,10,Bristol,Marketplace,Card,Returned
+ORD0014,2025-02-27,C0076,Phone,Electronics,5,1153.59,0,Liverpool,Online,Bank Transfer,Completed
+ORD0015,2025-11-17,C0077,Chair,Furniture,3,763.0,0,Leeds,Online,Cash,Completed
+ORD0016,2025-01-10,C0029,Water Bottle,Accessories,1,899.62,5,Glasgow,Store,PayPal,Completed
+ORD0017,2025-02-05,C0195,Desk,Furniture,2,131.22,5,Birmingham,Online,Bank Transfer,Cancelled
+ORD0018,2025-08-05,C0247,Headphones,Electronics,5,792.93,10,Leeds,Marketplace,PayPal,Returned
+ORD0019,2025-07-11,C0113,Chair,Furniture,7,1492.74,15,Cardiff,Online,PayPal,Completed
+ORD0020,2025-04-28,C0151,Phone,Electronics,6,34.49,10,Leeds,Online,Card,Returned
+ORD0021,2025-06-19,C0019,Laptop,Electronics,4,103.9,0,Leeds,Store,Bank Transfer,Completed
+ORD0022,2025-10-23,C0122,Water Bottle,Accessories,3,1085.86,10,Leeds,Store,Bank Transfer,Completed
+ORD0023,2025-08-05,C0106,Phone,Electronics,2,989.5,0,Cardiff,Marketplace,Card,Returned
+ORD0024,2025-02-25,C0064,Phone,Electronics,1,605.72,0,Leeds,Online,Bank Transfer,Completed
+ORD0025,2025-02-08,C0114,Pen Pack,Stationery,3,419.98,0,Manchester,Online,Card,Completed
+ORD0026,2025-04-20,C0222,Desk,Furniture,3,611.4,5,Liverpool,Online,PayPal,Pending
+ORD0027,2025-08-21,C0074,Laptop,Electronics,7,400.01,20,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0028,2025-10-24,C0189,Desk,Furniture,5,328.9,0,London,Marketplace,Cash,Completed
+ORD0029,2025-09-29,C0041,Laptop,Electronics,8,755.77,20,London,Marketplace,Card,Completed
+ORD0030,2025-07-26,C0031,Phone,Electronics,2,1013.79,0,Leeds,Marketplace,Card,Cancelled
+ORD0031,2025-09-25,C0081,Phone,Electronics,7,987.09,10,Bristol,Online,Cash,Completed
+ORD0032,2025-06-03,C0118,Chair,Furniture,7,198.92,15,Glasgow,Online,Card,Pending
+ORD0033,2025-09-17,C0068,Monitor,Electronics,2,112.67,0,Birmingham,Store,Card,Completed
+ORD0034,2025-10-06,C0181,Notebook,Stationery,5,239.15,20,Bristol,Marketplace,Card,Returned
+ORD0035,2025-03-10,C0068,Water Bottle,Accessories,5,1397.84,0,Manchester,Online,PayPal,Completed
+ORD0036,2025-12-18,C0163,Chair,Furniture,4,1077.27,0,Bristol,Marketplace,Bank Transfer,Completed
+ORD0037,2025-05-22,C0012,Laptop,Electronics,2,952.52,20,London,Store,PayPal,Returned
+ORD0038,2025-12-28,C0110,Chair,Furniture,3,1112.62,10,London,Online,Card,Returned
+ORD0039,2025-10-10,C0038,Headphones,Electronics,1,1252.39,10,Liverpool,Online,Card,Completed
+ORD0040,2025-12-16,C0064,Notebook,Stationery,1,1348.69,0,Manchester,Store,Bank Transfer,Cancelled
+ORD0041,2025-04-01,C0226,Headphones,Electronics,4,1297.31,20,Liverpool,Online,PayPal,Returned
+ORD0042,2025-05-08,C0069,Notebook,Stationery,7,1203.95,20,Birmingham,Marketplace,Card,Pending
+ORD0043,2025-08-24,C0090,Laptop,Electronics,8,335.98,20,Bristol,Online,PayPal,Completed
+ORD0044,2025-02-05,C0248,Desk,Furniture,7,494.41,20,Bristol,Store,Bank Transfer,Returned
+ORD0045,2025-05-14,C0046,Water Bottle,Accessories,6,1409.04,0,Bristol,Online,Card,Cancelled
+ORD0046,2025-08-12,C0156,Pen Pack,Stationery,6,1093.63,0,Manchester,Store,PayPal,Completed
+ORD0047,2025-10-03,C0176,Laptop,Electronics,7,5.53,20,Leeds,Store,Bank Transfer,Completed
+ORD0048,2025-06-03,C0130,Notebook,Stationery,6,996.09,0,Bristol,Marketplace,Bank Transfer,Completed
+ORD0049,2025-08-04,C0171,Pen Pack,Stationery,5,832.96,0,Liverpool,Marketplace,PayPal,Cancelled
+ORD0050,2025-01-01,C0078,Monitor,Electronics,5,610.89,20,Bristol,Online,Bank Transfer,Cancelled
+ORD0051,2025-12-12,C0055,Monitor,Electronics,6,699.09,5,Cardiff,Marketplace,PayPal,Returned
+ORD0052,2025-11-14,C0086,Phone,Electronics,5,774.63,15,Manchester,Online,Cash,Completed
+ORD0053,2025-09-01,C0157,Desk,Furniture,3,39.56,0,Manchester,Store,Bank Transfer,Returned
+ORD0054,2025-09-11,C0103,Monitor,Electronics,4,1078.36,5,Leeds,Online,Card,Completed
+ORD0055,2025-09-23,C0119,Pen Pack,Stationery,4,266.3,15,London,Marketplace,PayPal,Completed
+ORD0056,2025-09-29,C0144,Backpack,Accessories,3,1202.72,15,Glasgow,Store,Bank Transfer,Cancelled
+ORD0057,2025-08-19,C0067,Backpack,Accessories,3,1116.25,5,Leeds,Marketplace,Cash,Cancelled
+ORD0058,2025-05-27,C0061,Backpack,Accessories,4,414.07,0,Bristol,Store,Cash,Cancelled
+ORD0059,2025-12-22,C0040,Phone,Electronics,3,228.79,5,Leeds,Online,Bank Transfer,Pending
+ORD0060,2025-08-04,C0100,Notebook,Stationery,8,625.41,0,London,Marketplace,Bank Transfer,Pending
+ORD0061,2025-08-03,C0138,Laptop,Electronics,6,450.02,5,Leeds,Store,PayPal,Completed
+ORD0062,2025-12-09,C0174,Pen Pack,Stationery,8,46.45,0,Liverpool,Marketplace,PayPal,Pending
+ORD0063,2025-10-16,C0170,Headphones,Electronics,1,1360.67,10,London,Online,Bank Transfer,Completed
+ORD0064,2025-06-17,C0055,Backpack,Accessories,3,78.28,5,Cardiff,Store,Cash,Pending
+ORD0065,2025-08-29,C0005,Chair,Furniture,7,380.65,0,London,Store,PayPal,Returned
+ORD0066,2025-04-13,C0215,Phone,Electronics,1,1132.09,0,London,Marketplace,PayPal,Completed
+ORD0067,2025-04-22,C0120,Headphones,Electronics,8,1005.18,10,Bristol,Store,PayPal,Cancelled
+ORD0068,2025-06-09,C0028,Monitor,Electronics,2,1167.35,0,London,Store,Bank Transfer,Pending
+ORD0069,2025-11-18,C0063,Desk,Furniture,2,889.37,20,Manchester,Marketplace,Cash,Returned
+ORD0070,2025-01-22,C0089,Monitor,Electronics,2,1194.95,10,Liverpool,Marketplace,Cash,Completed
+ORD0071,2025-09-08,C0028,Water Bottle,Accessories,6,21.94,5,Liverpool,Store,Bank Transfer,Returned
+ORD0072,2025-11-30,C0070,Headphones,Electronics,7,266.68,10,Cardiff,Store,Bank Transfer,Returned
+ORD0073,2025-02-14,C0072,Monitor,Electronics,5,485.49,0,Cardiff,Online,Bank Transfer,Cancelled
+ORD0074,2025-06-16,C0047,Monitor,Electronics,7,506.59,5,Cardiff,Online,Cash,Completed
+ORD0075,2025-05-22,C0143,Notebook,Stationery,5,1320.84,15,London,Marketplace,PayPal,Completed
+ORD0076,2025-05-04,C0177,Desk,Furniture,7,734.4,20,Cardiff,Marketplace,Bank Transfer,Pending
+ORD0077,2025-12-21,C0063,Laptop,Electronics,2,443.47,5,Bristol,Marketplace,Cash,Pending
+ORD0078,2025-10-09,C0085,Water Bottle,Accessories,6,639.98,15,Glasgow,Marketplace,Bank Transfer,Completed
+ORD0079,2025-04-09,C0081,Chair,Furniture,5,348.12,15,Manchester,Marketplace,PayPal,Completed
+ORD0080,2025-09-26,C0153,Desk,Furniture,8,416.92,10,Bristol,Online,PayPal,Completed
+ORD0081,2025-12-29,C0137,Desk,Furniture,6,271.62,0,Birmingham,Store,Card,Completed
+ORD0082,2025-11-23,C0223,Water Bottle,Accessories,5,1047.03,0,Cardiff,Online,Card,Cancelled
+ORD0083,2025-04-05,C0248,Chair,Furniture,8,719.64,0,London,Store,Bank Transfer,Completed
+ORD0084,2025-11-19,C0176,Phone,Electronics,7,739.14,10,London,Online,PayPal,Cancelled
+ORD0085,2025-10-13,C0196,Chair,Furniture,2,1490.9,0,Liverpool,Marketplace,PayPal,Cancelled
+ORD0086,2025-10-29,C0110,Pen Pack,Stationery,8,1363.03,0,Bristol,Marketplace,Card,Cancelled
+ORD0087,2025-12-05,C0021,Phone,Electronics,4,939.4,0,Birmingham,Online,PayPal,Cancelled
+ORD0088,2025-12-19,C0153,Phone,Electronics,3,7.01,5,Cardiff,Store,Card,Completed
+ORD0089,2025-02-06,C0176,Chair,Furniture,5,1055.37,5,Leeds,Store,PayPal,Pending
+ORD0090,2025-03-14,C0019,Phone,Electronics,4,972.51,0,London,Online,Cash,Cancelled
+ORD0091,2025-12-19,C0078,Monitor,Electronics,5,660.41,5,Liverpool,Store,Bank Transfer,Pending
+ORD0092,2025-06-15,C0155,Phone,Electronics,1,1334.47,15,Bristol,Online,Card,Completed
+ORD0093,2025-05-18,C0148,Monitor,Electronics,1,1499.36,15,London,Online,Bank Transfer,Cancelled
+ORD0094,2025-08-12,C0163,Backpack,Accessories,5,274.69,10,Cardiff,Online,Bank Transfer,Completed
+ORD0095,2025-03-24,C0085,Pen Pack,Stationery,6,483.62,0,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0096,2025-05-10,C0083,Pen Pack,Stationery,1,683.87,0,Manchester,Store,Card,Returned
+ORD0097,2025-09-23,C0093,Water Bottle,Accessories,8,621.63,0,Cardiff,Marketplace,Bank Transfer,Completed
+ORD0098,2025-08-13,C0226,Desk,Furniture,5,825.18,0,Cardiff,Online,Card,Returned
+ORD0099,2025-10-10,C0004,Monitor,Electronics,4,1065.54,0,Liverpool,Online,PayPal,Completed
+ORD0100,2025-09-13,C0239,Backpack,Accessories,2,972.62,0,Bristol,Marketplace,Cash,Pending
+ORD0101,2025-03-16,C0099,Backpack,Accessories,8,367.87,10,Leeds,Marketplace,PayPal,Completed
+ORD0102,2025-09-17,C0069,Chair,Furniture,7,511.79,20,London,Store,Cash,Cancelled
+ORD0103,2025-10-03,C0124,Monitor,Electronics,8,1298.3,5,Glasgow,Store,Bank Transfer,Pending
+ORD0104,2025-10-20,C0099,Notebook,Stationery,4,1471.22,0,Leeds,Store,Card,Completed
+ORD0105,2025-11-30,C0039,Backpack,Accessories,7,580.96,15,Cardiff,Online,PayPal,Cancelled
+ORD0106,2025-08-14,C0026,Monitor,Electronics,6,1304.94,20,Cardiff,Online,PayPal,Pending
+ORD0107,2025-06-23,C0160,Headphones,Electronics,2,705.83,0,Liverpool,Marketplace,Card,Completed
+ORD0108,2025-09-07,C0224,Water Bottle,Accessories,7,1431.35,15,London,Marketplace,Card,Completed
+ORD0109,2025-02-20,C0195,Chair,Furniture,4,1120.91,5,Manchester,Store,PayPal,Returned
+ORD0110,2025-01-29,C0076,Chair,Furniture,1,71.85,20,Glasgow,Store,Bank Transfer,Completed
+ORD0111,2025-04-03,C0044,Desk,Furniture,7,850.19,20,Birmingham,Online,Bank Transfer,Cancelled
+ORD0112,2025-04-29,C0119,Desk,Furniture,8,1369.51,0,Bristol,Store,Cash,Returned
+ORD0113,2025-10-07,C0041,Laptop,Electronics,8,1352.11,15,Manchester,Store,Cash,Cancelled
+ORD0114,2025-06-04,C0051,Chair,Furniture,7,1036.4,5,Liverpool,Store,Card,Completed
+ORD0115,2025-06-01,C0006,Pen Pack,Stationery,6,863.49,15,Liverpool,Store,Card,Cancelled
+ORD0116,2025-04-28,C0156,Laptop,Electronics,8,1249.76,0,Glasgow,Online,PayPal,Cancelled
+ORD0117,2025-11-27,C0011,Chair,Furniture,3,943.49,15,Bristol,Store,Card,Cancelled
+ORD0118,2025-06-17,C0192,Notebook,Stationery,3,137.93,0,Liverpool,Online,PayPal,Completed
+ORD0119,2025-03-26,C0066,Water Bottle,Accessories,6,797.69,0,Cardiff,Store,Cash,Completed
+ORD0120,2025-12-13,C0186,Backpack,Accessories,2,213.71,0,Liverpool,Marketplace,Cash,Completed
+ORD0121,2025-08-21,C0095,Pen Pack,Stationery,1,398.89,0,Bristol,Marketplace,Bank Transfer,Returned
+ORD0122,2025-01-13,C0159,Notebook,Stationery,2,1013.23,5,Glasgow,Marketplace,PayPal,Returned
+ORD0123,2025-11-29,C0105,Phone,Electronics,8,1364.35,0,Manchester,Online,Card,Completed
+ORD0124,2025-10-03,C0035,Chair,Furniture,8,176.83,0,Liverpool,Store,Cash,Returned
+ORD0125,2025-03-21,C0227,Water Bottle,Accessories,7,882.25,15,Liverpool,Marketplace,Card,Pending
+ORD0126,2025-01-17,C0177,Monitor,Electronics,7,1408.76,0,Glasgow,Online,Bank Transfer,Pending
+ORD0127,2025-07-08,C0140,Desk,Furniture,6,151.73,15,Glasgow,Online,Bank Transfer,Completed
+ORD0128,2025-08-21,C0024,Desk,Furniture,2,1423.67,20,Leeds,Marketplace,Card,Completed
+ORD0129,2025-10-17,C0053,Notebook,Stationery,4,1483.26,20,Manchester,Marketplace,PayPal,Cancelled
+ORD0130,2025-11-02,C0001,Desk,Furniture,4,494.85,0,Bristol,Online,PayPal,Cancelled
+ORD0131,2025-01-14,C0034,Chair,Furniture,3,167.56,20,London,Store,PayPal,Cancelled
+ORD0132,2025-03-06,C0190,Notebook,Stationery,1,263.85,0,Liverpool,Marketplace,Card,Returned
+ORD0133,2025-09-20,C0152,Phone,Electronics,8,674.07,0,Manchester,Store,PayPal,Cancelled
+ORD0134,2025-02-01,C0123,Laptop,Electronics,5,688.69,0,Liverpool,Store,Card,Pending
+ORD0135,2025-11-08,C0038,Backpack,Accessories,2,1349.2,0,Manchester,Online,Cash,Cancelled
+ORD0136,2025-09-29,C0076,Monitor,Electronics,6,573.21,10,Cardiff,Marketplace,Bank Transfer,Completed
+ORD0137,2025-07-31,C0087,Phone,Electronics,4,646.81,0,Cardiff,Store,Bank Transfer,Returned
+ORD0138,2025-05-11,C0096,Phone,Electronics,6,641.87,15,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0139,2025-07-10,C0208,Phone,Electronics,2,142.57,0,Birmingham,Marketplace,Card,Cancelled
+ORD0140,2025-07-01,C0224,Water Bottle,Accessories,6,1006.01,5,Liverpool,Marketplace,Card,Completed
+ORD0141,2025-09-17,C0055,Monitor,Electronics,5,529.41,10,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0142,2025-02-28,C0196,Phone,Electronics,6,1268.52,0,Bristol,Marketplace,PayPal,Pending
+ORD0143,2025-12-22,C0069,Water Bottle,Accessories,1,914.67,15,London,Online,Cash,Returned
+ORD0144,2025-03-15,C0145,Chair,Furniture,6,528.48,0,Liverpool,Online,PayPal,Returned
+ORD0145,2025-07-12,C0108,Laptop,Electronics,2,1119.93,0,Cardiff,Store,PayPal,Completed
+ORD0146,2025-11-02,C0022,Chair,Furniture,6,1165.92,10,London,Online,PayPal,Cancelled
+ORD0147,2025-08-06,C0125,Laptop,Electronics,2,410.34,15,Cardiff,Store,Cash,Completed
+ORD0148,2025-05-26,C0174,Water Bottle,Accessories,2,519.72,0,Cardiff,Marketplace,Cash,Completed
+ORD0149,2025-01-04,C0053,Desk,Furniture,7,1476.72,0,Bristol,Online,PayPal,Completed
+ORD0150,2025-08-09,C0045,Chair,Furniture,6,182.62,5,Birmingham,Store,PayPal,Cancelled
+ORD0151,2025-01-22,C0112,Water Bottle,Accessories,6,110.9,20,London,Store,Card,Completed
+ORD0152,2025-11-24,C0107,Monitor,Electronics,7,861.38,15,Bristol,Online,Bank Transfer,Completed
+ORD0153,2025-08-24,C0213,Notebook,Stationery,3,1202.58,10,Glasgow,Online,Bank Transfer,Completed
+ORD0154,2025-02-10,C0102,Desk,Furniture,7,884.54,10,Bristol,Marketplace,Cash,Completed
+ORD0155,2025-02-28,C0136,Notebook,Stationery,3,117.34,15,Leeds,Store,Cash,Returned
+ORD0156,2025-04-12,C0045,Headphones,Electronics,4,156.9,0,Birmingham,Marketplace,Card,Completed
+ORD0157,2025-10-24,C0115,Backpack,Accessories,8,1132.41,20,Glasgow,Marketplace,Cash,Completed
+ORD0158,2025-06-05,C0204,Backpack,Accessories,2,704.97,15,Bristol,Marketplace,Card,Completed
+ORD0159,2025-01-20,C0015,Water Bottle,Accessories,2,467.68,5,Glasgow,Store,Card,Returned
+ORD0160,2025-01-22,C0116,Phone,Electronics,7,695.68,10,Leeds,Store,Bank Transfer,Cancelled
+ORD0161,2025-06-25,C0183,Headphones,Electronics,1,677.43,20,Manchester,Marketplace,PayPal,Completed
+ORD0162,2025-09-25,C0157,Desk,Furniture,8,1486.51,10,Birmingham,Store,Cash,Completed
+ORD0163,2025-11-03,C0014,Pen Pack,Stationery,7,1162.37,15,Glasgow,Online,Cash,Completed
+ORD0164,2025-12-03,C0247,Water Bottle,Accessories,7,428.37,15,Birmingham,Store,Card,Cancelled
+ORD0165,2025-12-24,C0170,Headphones,Electronics,6,467.42,15,Liverpool,Online,Card,Completed
+ORD0166,2025-03-07,C0172,Water Bottle,Accessories,7,966.31,0,Manchester,Marketplace,Bank Transfer,Cancelled
+ORD0167,2025-04-20,C0088,Notebook,Stationery,1,545.81,0,Cardiff,Online,PayPal,Completed
+ORD0168,2025-02-21,C0130,Headphones,Electronics,2,445.8,20,London,Marketplace,Cash,Cancelled
+ORD0169,2025-12-21,C0198,Headphones,Electronics,7,233.92,0,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0170,2025-08-16,C0157,Pen Pack,Stationery,6,1015.52,0,Bristol,Marketplace,Bank Transfer,Completed
+ORD0171,2025-08-29,C0232,Water Bottle,Accessories,4,466.27,20,Leeds,Store,Bank Transfer,Pending
+ORD0172,2025-03-24,C0210,Chair,Furniture,7,755.85,5,Leeds,Marketplace,PayPal,Completed
+ORD0173,2025-02-22,C0183,Laptop,Electronics,8,1311.55,10,Manchester,Store,Card,Completed
+ORD0174,2025-08-12,C0024,Chair,Furniture,8,1358.24,0,Leeds,Store,Cash,Completed
+ORD0175,2025-05-01,C0099,Pen Pack,Stationery,1,596.49,0,Manchester,Store,PayPal,Completed
+ORD0176,2025-06-21,C0203,Notebook,Stationery,2,1259.25,15,Birmingham,Online,Card,Completed
+ORD0177,2025-08-18,C0158,Backpack,Accessories,3,1138.99,5,London,Online,Card,Completed
+ORD0178,2025-11-08,C0136,Desk,Furniture,3,824.56,15,Liverpool,Online,Cash,Completed
+ORD0179,2025-11-24,C0204,Chair,Furniture,2,74.48,5,Cardiff,Online,Card,Pending
+ORD0180,2025-05-04,C0184,Monitor,Electronics,1,949.04,10,Birmingham,Store,Bank Transfer,Completed
+ORD0181,2025-04-06,C0171,Monitor,Electronics,6,363.12,5,Manchester,Marketplace,Cash,Completed
+ORD0182,2025-01-23,C0163,Water Bottle,Accessories,1,587.51,5,Liverpool,Store,Cash,Returned
+ORD0183,2025-05-04,C0188,Laptop,Electronics,6,1183.41,0,Manchester,Marketplace,Cash,Completed
+ORD0184,2025-11-26,C0045,Laptop,Electronics,6,820.38,20,Cardiff,Marketplace,Bank Transfer,Returned
+ORD0185,2025-08-23,C0010,Headphones,Electronics,3,97.46,20,Bristol,Online,Card,Completed
+ORD0186,2025-07-23,C0209,Laptop,Electronics,6,1400.26,10,Cardiff,Store,Card,Returned
+ORD0187,2025-01-25,C0222,Desk,Furniture,5,537.39,20,Glasgow,Store,Card,Completed
+ORD0188,2025-06-23,C0250,Pen Pack,Stationery,7,1115.73,5,Birmingham,Store,Bank Transfer,Completed
+ORD0189,2025-08-06,C0021,Water Bottle,Accessories,5,1202.32,15,Liverpool,Marketplace,PayPal,Cancelled
+ORD0190,2025-12-05,C0076,Chair,Furniture,6,156.59,0,Bristol,Store,Bank Transfer,Completed
+ORD0191,2025-06-30,C0158,Backpack,Accessories,6,672.35,15,Liverpool,Store,Card,Completed
+ORD0192,2025-12-14,C0041,Pen Pack,Stationery,6,771.09,15,London,Online,Bank Transfer,Completed
+ORD0193,2025-07-07,C0093,Headphones,Electronics,2,356.29,15,Liverpool,Marketplace,Card,Cancelled
+ORD0194,2025-08-16,C0196,Headphones,Electronics,8,1423.39,0,Manchester,Marketplace,PayPal,Cancelled
+ORD0195,2025-05-08,C0246,Notebook,Stationery,7,473.64,0,Manchester,Online,PayPal,Pending
+ORD0196,2025-05-15,C0199,Water Bottle,Accessories,7,1370.57,0,Bristol,Marketplace,Bank Transfer,Completed
+ORD0197,2025-04-13,C0032,Monitor,Electronics,5,1041.89,5,Birmingham,Online,Bank Transfer,Completed
+ORD0198,2025-06-13,C0171,Backpack,Accessories,2,1216.34,20,Glasgow,Marketplace,Card,Cancelled
+ORD0199,2025-03-22,C0183,Water Bottle,Accessories,5,1337.32,20,Birmingham,Store,PayPal,Completed
+ORD0200,2025-01-14,C0093,Desk,Furniture,3,357.39,5,Glasgow,Store,PayPal,Cancelled
+ORD0201,2025-09-03,C0135,Phone,Electronics,2,466.01,15,Liverpool,Store,Card,Completed
+ORD0202,2025-09-22,C0089,Notebook,Stationery,2,676.61,15,Birmingham,Marketplace,PayPal,Completed
+ORD0203,2025-03-20,C0078,Pen Pack,Stationery,1,1247.59,10,Birmingham,Online,Cash,Returned
+ORD0204,2025-05-26,C0217,Desk,Furniture,6,1421.38,10,Manchester,Store,PayPal,Returned
+ORD0205,2025-11-11,C0137,Water Bottle,Accessories,5,190.38,0,Manchester,Marketplace,PayPal,Cancelled
+ORD0206,2025-11-06,C0087,Monitor,Electronics,3,259.29,10,London,Online,Card,Completed
+ORD0207,2025-10-20,C0107,Monitor,Electronics,5,977.74,20,London,Store,Cash,Returned
+ORD0208,2025-12-17,C0104,Chair,Furniture,8,369.58,20,Bristol,Store,Card,Returned
+ORD0209,2025-08-26,C0053,Laptop,Electronics,3,661.09,5,Glasgow,Marketplace,PayPal,Completed
+ORD0210,2025-07-09,C0132,Notebook,Stationery,6,1463.14,0,Manchester,Store,PayPal,Pending
+ORD0211,2025-02-19,C0013,Phone,Electronics,5,676.05,0,Bristol,Store,Bank Transfer,Completed
+ORD0212,2025-06-10,C0049,Headphones,Electronics,6,1400.83,15,Birmingham,Store,Bank Transfer,Pending
+ORD0213,2025-09-16,C0118,Chair,Furniture,8,37.69,5,Leeds,Online,Cash,Completed
+ORD0214,2025-12-01,C0173,Laptop,Electronics,5,743.86,20,Cardiff,Store,Card,Completed
+ORD0215,2025-07-07,C0196,Pen Pack,Stationery,3,1324.04,15,Liverpool,Store,Card,Pending
+ORD0216,2025-02-07,C0099,Laptop,Electronics,4,545.7,0,Cardiff,Marketplace,Cash,Cancelled
+ORD0217,2025-07-21,C0096,Monitor,Electronics,2,195.61,0,Glasgow,Marketplace,Cash,Completed
+ORD0218,2025-01-20,C0036,Desk,Furniture,7,751.62,0,Glasgow,Store,Bank Transfer,Completed
+ORD0219,2025-06-13,C0042,Monitor,Electronics,3,493.96,10,Liverpool,Marketplace,Cash,Cancelled
+ORD0220,2025-09-01,C0209,Notebook,Stationery,8,1063.98,0,London,Store,Cash,Returned
+ORD0221,2025-12-19,C0162,Phone,Electronics,7,876.8,20,London,Marketplace,Bank Transfer,Completed
+ORD0222,2025-09-03,C0044,Monitor,Electronics,4,1082.94,10,Liverpool,Online,PayPal,Completed
+ORD0223,2025-06-10,C0108,Monitor,Electronics,2,288.6,5,Birmingham,Store,PayPal,Pending
+ORD0224,2025-02-01,C0181,Water Bottle,Accessories,8,1309.61,15,Birmingham,Marketplace,PayPal,Cancelled
+ORD0225,2025-03-30,C0118,Notebook,Stationery,8,789.64,0,Glasgow,Marketplace,Cash,Returned
+ORD0226,2025-05-23,C0143,Chair,Furniture,8,290.82,0,Bristol,Online,Cash,Completed
+ORD0227,2025-10-14,C0240,Desk,Furniture,8,477.61,0,Bristol,Store,Card,Cancelled
+ORD0228,2025-06-26,C0245,Water Bottle,Accessories,7,1343.95,5,Birmingham,Store,Card,Completed
+ORD0229,2025-05-12,C0192,Phone,Electronics,6,1386.24,15,Cardiff,Online,PayPal,Cancelled
+ORD0230,2025-10-28,C0062,Chair,Furniture,5,208.5,10,Leeds,Online,PayPal,Returned
+ORD0231,2025-08-30,C0026,Desk,Furniture,1,153.0,0,Birmingham,Online,PayPal,Pending
+ORD0232,2025-05-28,C0083,Backpack,Accessories,8,976.86,20,Bristol,Marketplace,Card,Completed
+ORD0233,2025-01-20,C0234,Monitor,Electronics,4,804.12,15,Birmingham,Store,PayPal,Completed
+ORD0234,2025-05-29,C0225,Pen Pack,Stationery,8,281.91,15,London,Online,Cash,Cancelled
+ORD0235,2025-05-26,C0117,Monitor,Electronics,2,1392.9,0,Cardiff,Online,Bank Transfer,Completed
+ORD0236,2025-08-23,C0166,Desk,Furniture,2,498.03,15,Bristol,Marketplace,PayPal,Completed
+ORD0237,2025-04-09,C0045,Notebook,Stationery,5,852.97,20,Liverpool,Store,Cash,Completed
+ORD0238,2025-09-02,C0083,Pen Pack,Stationery,2,279.62,0,Leeds,Online,Cash,Pending
+ORD0239,2025-06-04,C0150,Desk,Furniture,8,1131.37,0,London,Store,Cash,Returned
+ORD0240,2025-06-07,C0041,Desk,Furniture,1,1002.68,5,Liverpool,Marketplace,Cash,Returned
+ORD0241,2025-04-23,C0246,Phone,Electronics,5,553.21,0,Birmingham,Store,PayPal,Pending
+ORD0242,2025-08-30,C0194,Monitor,Electronics,6,625.52,10,Leeds,Online,Card,Cancelled
+ORD0243,2025-02-27,C0016,Backpack,Accessories,6,119.92,10,Leeds,Marketplace,PayPal,Completed
+ORD0244,2025-10-26,C0126,Notebook,Stationery,8,177.01,0,Manchester,Marketplace,Bank Transfer,Completed
+ORD0245,2025-10-16,C0015,Backpack,Accessories,3,771.33,5,Cardiff,Marketplace,Cash,Returned
+ORD0246,2025-04-22,C0149,Laptop,Electronics,7,383.92,0,Manchester,Online,Bank Transfer,Completed
+ORD0247,2025-08-30,C0009,Phone,Electronics,1,1402.07,0,Bristol,Store,PayPal,Completed
+ORD0248,2025-08-18,C0223,Pen Pack,Stationery,6,1489.31,5,Liverpool,Store,Card,Returned
+ORD0249,2025-03-02,C0046,Water Bottle,Accessories,3,981.34,0,Liverpool,Marketplace,PayPal,Returned
+ORD0250,2025-08-26,C0173,Desk,Furniture,1,1135.0,0,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0251,2025-04-07,C0240,Desk,Furniture,8,521.2,0,Manchester,Online,Bank Transfer,Cancelled
+ORD0252,2025-11-01,C0009,Laptop,Electronics,4,311.5,0,Cardiff,Marketplace,Card,Completed
+ORD0253,2025-04-22,C0194,Laptop,Electronics,7,660.13,10,London,Online,Cash,Completed
+ORD0254,2025-12-11,C0210,Monitor,Electronics,6,867.48,20,Glasgow,Online,Cash,Completed
+ORD0255,2025-02-01,C0143,Water Bottle,Accessories,4,622.1,0,Birmingham,Marketplace,Bank Transfer,Cancelled
+ORD0256,2025-12-10,C0098,Backpack,Accessories,1,1458.52,15,Glasgow,Marketplace,Bank Transfer,Pending
+ORD0257,2025-10-03,C0122,Headphones,Electronics,5,566.56,20,Leeds,Online,Cash,Returned
+ORD0258,2025-07-31,C0248,Headphones,Electronics,8,1372.37,10,Liverpool,Marketplace,PayPal,Pending
+ORD0259,2025-02-10,C0237,Desk,Furniture,5,307.4,15,Cardiff,Store,Card,Cancelled
+ORD0260,2025-11-06,C0155,Desk,Furniture,1,404.89,15,London,Online,PayPal,Cancelled
+ORD0261,2025-06-20,C0078,Water Bottle,Accessories,4,720.65,20,London,Online,PayPal,Returned
+ORD0262,2025-11-06,C0181,Phone,Electronics,8,1371.92,15,Leeds,Store,PayPal,Cancelled
+ORD0263,2025-11-29,C0092,Notebook,Stationery,5,572.85,10,Bristol,Store,Cash,Cancelled
+ORD0264,2025-08-29,C0195,Backpack,Accessories,8,150.62,15,Glasgow,Online,Cash,Completed
+ORD0265,2025-03-16,C0005,Pen Pack,Stationery,1,845.1,0,Bristol,Marketplace,Bank Transfer,Completed
+ORD0266,2025-10-19,C0214,Headphones,Electronics,4,496.81,5,Leeds,Store,Cash,Completed
+ORD0267,2025-06-30,C0044,Backpack,Accessories,8,692.86,15,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0268,2025-02-08,C0242,Water Bottle,Accessories,1,787.34,20,London,Online,Bank Transfer,Completed
+ORD0269,2025-04-22,C0130,Desk,Furniture,2,1061.63,0,Cardiff,Store,Card,Cancelled
+ORD0270,2025-01-04,C0137,Monitor,Electronics,8,989.95,0,Liverpool,Online,Card,Cancelled
+ORD0271,2025-12-24,C0173,Chair,Furniture,5,28.66,20,Liverpool,Online,Card,Completed
+ORD0272,2025-09-27,C0065,Water Bottle,Accessories,3,363.73,10,Glasgow,Store,Bank Transfer,Completed
+ORD0273,2025-12-23,C0058,Notebook,Stationery,7,690.12,0,Bristol,Marketplace,Card,Returned
+ORD0274,2025-10-10,C0122,Laptop,Electronics,2,609.7,5,London,Marketplace,Card,Returned
+ORD0275,2025-11-27,C0201,Headphones,Electronics,2,751.29,5,Glasgow,Marketplace,Card,Cancelled
+ORD0276,2025-12-21,C0228,Laptop,Electronics,4,319.49,20,Cardiff,Store,Card,Completed
+ORD0277,2025-06-11,C0005,Chair,Furniture,1,271.49,20,Leeds,Marketplace,PayPal,Returned
+ORD0278,2025-05-04,C0146,Pen Pack,Stationery,2,451.02,10,Liverpool,Marketplace,Cash,Pending
+ORD0279,2025-01-28,C0026,Headphones,Electronics,2,752.69,0,Liverpool,Online,Card,Completed
+ORD0280,2025-01-16,C0163,Monitor,Electronics,7,1453.47,0,Bristol,Store,Bank Transfer,Completed
+ORD0281,2025-10-27,C0170,Notebook,Stationery,7,649.48,15,Liverpool,Online,Cash,Completed
+ORD0282,2025-12-31,C0201,Phone,Electronics,2,404.15,5,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0283,2025-08-16,C0093,Notebook,Stationery,2,140.01,0,Bristol,Online,PayPal,Completed
+ORD0284,2025-09-20,C0105,Headphones,Electronics,7,674.92,10,Manchester,Online,Card,Completed
+ORD0285,2025-06-16,C0222,Water Bottle,Accessories,2,896.6,20,Liverpool,Online,Cash,Pending
+ORD0286,2025-05-05,C0147,Pen Pack,Stationery,2,1088.09,10,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0287,2025-03-16,C0017,Headphones,Electronics,5,453.79,5,Birmingham,Store,Cash,Pending
+ORD0288,2025-05-09,C0242,Chair,Furniture,8,1174.65,0,Leeds,Marketplace,Bank Transfer,Cancelled
+ORD0289,2025-06-05,C0002,Monitor,Electronics,4,688.42,0,Liverpool,Store,Bank Transfer,Completed
+ORD0290,2025-11-30,C0250,Backpack,Accessories,6,647.63,20,Birmingham,Store,Cash,Cancelled
+ORD0291,2025-06-13,C0075,Desk,Furniture,8,473.33,5,Cardiff,Marketplace,PayPal,Completed
+ORD0292,2025-07-06,C0030,Pen Pack,Stationery,5,1225.29,5,Leeds,Marketplace,PayPal,Returned
+ORD0293,2025-12-29,C0054,Water Bottle,Accessories,1,1429.65,5,Cardiff,Store,Card,Pending
+ORD0294,2025-05-10,C0169,Backpack,Accessories,3,951.1,0,Birmingham,Marketplace,Bank Transfer,Pending
+ORD0295,2025-10-26,C0103,Phone,Electronics,8,1486.08,5,Liverpool,Marketplace,Card,Completed
+ORD0296,2025-12-03,C0171,Water Bottle,Accessories,2,166.73,0,Glasgow,Online,Card,Cancelled
+ORD0297,2025-02-24,C0003,Pen Pack,Stationery,6,1448.68,5,Manchester,Store,PayPal,Cancelled
+ORD0298,2025-08-26,C0198,Water Bottle,Accessories,4,670.33,5,Birmingham,Store,Card,Pending
+ORD0299,2025-03-01,C0213,Phone,Electronics,5,625.72,0,Birmingham,Store,Cash,Completed
+ORD0300,2025-09-01,C0025,Backpack,Accessories,4,783.11,0,Cardiff,Marketplace,Bank Transfer,Completed
+ORD0301,2025-02-28,C0006,Phone,Electronics,5,69.89,15,Glasgow,Marketplace,Card,Returned
+ORD0302,2025-03-23,C0085,Headphones,Electronics,4,775.44,10,Liverpool,Store,PayPal,Pending
+ORD0303,2025-07-22,C0008,Headphones,Electronics,3,961.8,5,Leeds,Store,Bank Transfer,Pending
+ORD0304,2025-12-27,C0208,Laptop,Electronics,4,311.06,20,Manchester,Marketplace,Card,Cancelled
+ORD0305,2025-02-28,C0068,Headphones,Electronics,6,491.0,5,Cardiff,Marketplace,Cash,Cancelled
+ORD0306,2025-06-30,C0217,Pen Pack,Stationery,7,881.75,0,Cardiff,Marketplace,PayPal,Returned
+ORD0307,2025-03-02,C0062,Chair,Furniture,2,1009.15,0,Bristol,Online,PayPal,Completed
+ORD0308,2025-10-22,C0099,Headphones,Electronics,7,629.1,0,Liverpool,Online,Bank Transfer,Returned
+ORD0309,2025-05-28,C0036,Water Bottle,Accessories,3,833.7,5,Birmingham,Store,Bank Transfer,Cancelled
+ORD0310,2025-03-11,C0050,Laptop,Electronics,6,1427.91,5,Liverpool,Marketplace,Bank Transfer,Pending
+ORD0311,2025-09-08,C0043,Backpack,Accessories,7,1066.08,5,Manchester,Marketplace,Card,Completed
+ORD0312,2025-05-28,C0044,Chair,Furniture,1,414.45,10,Cardiff,Marketplace,Bank Transfer,Cancelled
+ORD0313,2025-10-06,C0211,Water Bottle,Accessories,2,860.35,0,Glasgow,Marketplace,Card,Returned
+ORD0314,2025-12-01,C0193,Backpack,Accessories,4,1484.69,0,Leeds,Store,Card,Pending
+ORD0315,2025-08-13,C0222,Chair,Furniture,6,1293.71,0,Manchester,Online,PayPal,Returned
+ORD0316,2025-11-20,C0110,Monitor,Electronics,6,1291.99,10,Birmingham,Marketplace,PayPal,Completed
+ORD0317,2025-05-24,C0153,Desk,Furniture,1,856.4,10,Birmingham,Store,Cash,Completed
+ORD0318,2025-12-14,C0209,Monitor,Electronics,5,1428.74,10,Manchester,Online,Bank Transfer,Completed
+ORD0319,2025-05-08,C0038,Chair,Furniture,3,1053.04,0,Glasgow,Online,Bank Transfer,Pending
+ORD0320,2025-08-20,C0020,Headphones,Electronics,5,942.84,5,Manchester,Store,Cash,Returned
+ORD0321,2025-10-25,C0001,Notebook,Stationery,8,1425.53,0,Manchester,Marketplace,Bank Transfer,Returned
+ORD0322,2025-04-22,C0248,Notebook,Stationery,2,1194.13,5,Liverpool,Online,Bank Transfer,Completed
+ORD0323,2025-03-08,C0145,Notebook,Stationery,5,508.62,10,Cardiff,Store,Card,Completed
+ORD0324,2025-03-22,C0113,Phone,Electronics,8,27.37,20,Cardiff,Online,Bank Transfer,Completed
+ORD0325,2025-02-17,C0168,Headphones,Electronics,5,240.99,0,Glasgow,Store,Card,Completed
+ORD0326,2025-12-25,C0194,Headphones,Electronics,1,596.32,0,Leeds,Store,Card,Returned
+ORD0327,2025-03-09,C0152,Phone,Electronics,1,322.49,0,Leeds,Marketplace,Bank Transfer,Completed
+ORD0328,2025-08-05,C0178,Laptop,Electronics,6,1226.21,20,Birmingham,Store,Card,Completed
+ORD0329,2025-02-22,C0081,Pen Pack,Stationery,2,1096.95,0,Glasgow,Store,PayPal,Pending
+ORD0330,2025-01-05,C0157,Headphones,Electronics,3,105.41,10,Birmingham,Store,Cash,Returned
+ORD0331,2025-12-18,C0114,Desk,Furniture,3,1380.08,10,Leeds,Online,Card,Completed
+ORD0332,2025-06-11,C0203,Phone,Electronics,7,529.25,5,Birmingham,Online,Cash,Returned
+ORD0333,2025-11-08,C0073,Phone,Electronics,4,831.43,10,London,Marketplace,Cash,Completed
+ORD0334,2025-11-27,C0014,Water Bottle,Accessories,4,1122.52,0,Leeds,Store,Bank Transfer,Completed
+ORD0335,2025-09-28,C0228,Desk,Furniture,8,958.21,0,London,Store,Cash,Completed
+ORD0336,2025-03-30,C0196,Pen Pack,Stationery,7,550.02,15,Cardiff,Online,Card,Cancelled
+ORD0337,2025-01-31,C0243,Phone,Electronics,1,395.49,0,Liverpool,Marketplace,Cash,Returned
+ORD0338,2025-02-12,C0164,Water Bottle,Accessories,7,637.09,5,Birmingham,Store,Card,Completed
+ORD0339,2025-10-02,C0084,Phone,Electronics,4,1461.55,0,Liverpool,Marketplace,Card,Completed
+ORD0340,2025-08-11,C0030,Pen Pack,Stationery,4,89.69,0,Cardiff,Marketplace,Card,Completed
+ORD0341,2025-12-26,C0003,Headphones,Electronics,2,21.96,0,Birmingham,Store,Cash,Cancelled
+ORD0342,2025-05-18,C0188,Water Bottle,Accessories,5,252.94,0,Manchester,Online,Cash,Pending
+ORD0343,2025-11-18,C0020,Chair,Furniture,2,396.64,10,Cardiff,Store,Cash,Completed
+ORD0344,2025-02-22,C0229,Backpack,Accessories,3,553.43,0,Manchester,Online,Card,Completed
+ORD0345,2025-07-16,C0236,Laptop,Electronics,4,71.83,0,Birmingham,Online,Card,Cancelled
+ORD0346,2025-06-13,C0070,Pen Pack,Stationery,4,484.74,5,Manchester,Marketplace,Cash,Completed
+ORD0347,2025-09-22,C0012,Water Bottle,Accessories,1,271.48,20,Liverpool,Online,Bank Transfer,Completed
+ORD0348,2025-01-05,C0095,Chair,Furniture,6,132.32,5,Leeds,Store,Cash,Returned
+ORD0349,2025-09-10,C0198,Monitor,Electronics,4,697.5,10,Leeds,Marketplace,PayPal,Completed
+ORD0350,2025-06-27,C0163,Laptop,Electronics,7,38.79,10,London,Store,Card,Returned
+ORD0351,2025-05-02,C0108,Pen Pack,Stationery,5,158.61,10,Cardiff,Online,PayPal,Returned
+ORD0352,2025-09-24,C0106,Chair,Furniture,2,68.72,0,Glasgow,Store,Card,Cancelled
+ORD0353,2025-02-08,C0152,Phone,Electronics,3,956.91,5,London,Store,PayPal,Completed
+ORD0354,2025-07-21,C0180,Chair,Furniture,5,1276.82,20,Glasgow,Store,Bank Transfer,Completed
+ORD0355,2025-10-27,C0028,Desk,Furniture,2,1415.5,0,Birmingham,Online,PayPal,Pending
+ORD0356,2025-07-03,C0247,Backpack,Accessories,6,611.55,10,Leeds,Store,Cash,Pending
+ORD0357,2025-12-18,C0078,Chair,Furniture,2,138.36,20,London,Online,Cash,Completed
+ORD0358,2025-09-20,C0013,Phone,Electronics,4,1452.69,5,Bristol,Store,PayPal,Completed
+ORD0359,2025-05-08,C0025,Pen Pack,Stationery,8,835.26,10,Cardiff,Online,PayPal,Completed
+ORD0360,2025-03-08,C0051,Laptop,Electronics,1,1246.07,0,Liverpool,Store,Card,Cancelled
+ORD0361,2025-01-12,C0017,Monitor,Electronics,5,1376.39,0,Leeds,Marketplace,Bank Transfer,Completed
+ORD0362,2025-01-26,C0044,Phone,Electronics,6,186.42,5,Liverpool,Marketplace,Bank Transfer,Pending
+ORD0363,2025-07-01,C0055,Laptop,Electronics,7,1025.77,0,Birmingham,Store,Cash,Pending
+ORD0364,2025-05-06,C0166,Headphones,Electronics,1,922.32,10,Bristol,Store,Bank Transfer,Cancelled
+ORD0365,2025-03-12,C0108,Backpack,Accessories,1,134.32,5,Leeds,Marketplace,PayPal,Returned
+ORD0366,2025-07-03,C0123,Water Bottle,Accessories,1,1484.14,20,Cardiff,Store,Cash,Pending
+ORD0367,2025-04-23,C0008,Chair,Furniture,3,42.02,10,Bristol,Online,Bank Transfer,Cancelled
+ORD0368,2025-05-07,C0169,Notebook,Stationery,4,1461.05,0,Leeds,Store,Card,Completed
+ORD0369,2025-03-30,C0046,Monitor,Electronics,7,534.14,20,Leeds,Marketplace,Cash,Returned
+ORD0370,2025-10-18,C0145,Notebook,Stationery,1,1056.07,0,Birmingham,Marketplace,PayPal,Pending
+ORD0371,2025-02-16,C0015,Water Bottle,Accessories,5,265.81,0,Leeds,Marketplace,PayPal,Completed
+ORD0372,2025-04-14,C0207,Water Bottle,Accessories,8,4.02,10,Birmingham,Store,PayPal,Completed
+ORD0373,2025-03-14,C0199,Laptop,Electronics,1,224.12,15,Manchester,Marketplace,Cash,Completed
+ORD0374,2025-06-04,C0083,Notebook,Stationery,7,880.27,0,Birmingham,Online,Bank Transfer,Returned
+ORD0375,2025-12-22,C0228,Backpack,Accessories,6,263.78,10,Glasgow,Online,PayPal,Pending
+ORD0376,2025-01-01,C0243,Chair,Furniture,5,193.64,15,Liverpool,Marketplace,Card,Completed
+ORD0377,2025-04-24,C0164,Monitor,Electronics,6,1381.79,10,Manchester,Store,PayPal,Completed
+ORD0378,2025-03-27,C0163,Phone,Electronics,4,522.17,0,Manchester,Marketplace,Cash,Pending
+ORD0379,2025-02-04,C0090,Laptop,Electronics,5,316.9,15,Bristol,Online,Card,Completed
+ORD0380,2025-07-31,C0127,Pen Pack,Stationery,8,1099.68,0,Liverpool,Store,Bank Transfer,Completed
+ORD0381,2025-01-18,C0076,Backpack,Accessories,4,246.5,0,London,Store,Cash,Completed
+ORD0382,2025-03-24,C0188,Phone,Electronics,6,257.65,5,Manchester,Marketplace,Card,Completed
+ORD0383,2025-12-01,C0043,Monitor,Electronics,8,1057.64,5,Liverpool,Online,Card,Completed
+ORD0384,2025-12-23,C0142,Notebook,Stationery,4,1461.67,5,Bristol,Marketplace,Cash,Completed
+ORD0385,2025-10-09,C0216,Desk,Furniture,2,77.3,10,Cardiff,Online,Card,Completed
+ORD0386,2025-12-05,C0161,Laptop,Electronics,7,134.18,20,Cardiff,Online,Card,Completed
+ORD0387,2025-08-31,C0217,Desk,Furniture,3,958.37,0,Manchester,Store,Bank Transfer,Pending
+ORD0388,2025-07-18,C0048,Backpack,Accessories,5,139.43,10,Glasgow,Store,Cash,Completed
+ORD0389,2025-05-15,C0058,Backpack,Accessories,1,397.15,5,Bristol,Marketplace,Card,Completed
+ORD0390,2025-10-05,C0106,Phone,Electronics,2,1003.21,20,Leeds,Marketplace,Card,Pending
+ORD0391,2025-09-01,C0147,Water Bottle,Accessories,7,1448.54,15,Leeds,Store,Cash,Completed
+ORD0392,2025-10-20,C0174,Pen Pack,Stationery,1,754.65,10,Birmingham,Online,Bank Transfer,Completed
+ORD0393,2025-01-22,C0109,Headphones,Electronics,4,1213.27,0,Manchester,Marketplace,Bank Transfer,Completed
+ORD0394,2025-02-04,C0023,Headphones,Electronics,5,481.66,15,Liverpool,Marketplace,Bank Transfer,Cancelled
+ORD0395,2025-01-07,C0202,Notebook,Stationery,5,780.97,20,Liverpool,Online,Bank Transfer,Completed
+ORD0396,2025-02-21,C0202,Headphones,Electronics,2,1387.62,10,Bristol,Marketplace,Cash,Pending
+ORD0397,2025-11-08,C0122,Chair,Furniture,7,983.22,10,London,Online,Cash,Pending
+ORD0398,2025-12-20,C0061,Headphones,Electronics,7,61.06,0,London,Marketplace,Bank Transfer,Completed
+ORD0399,2025-06-05,C0080,Notebook,Stationery,1,508.79,20,Bristol,Store,Card,Completed
+ORD0400,2025-06-14,C0069,Headphones,Electronics,5,1461.41,5,Liverpool,Marketplace,Card,Completed
+ORD0401,2025-09-06,C0195,Backpack,Accessories,4,1370.41,5,Glasgow,Online,PayPal,Completed
+ORD0402,2025-09-26,C0226,Chair,Furniture,7,206.07,20,London,Online,PayPal,Completed
+ORD0403,2025-07-04,C0181,Laptop,Electronics,4,52.51,0,Leeds,Store,Cash,Pending
+ORD0404,2025-12-15,C0008,Water Bottle,Accessories,7,954.21,0,Leeds,Store,Bank Transfer,Cancelled
+ORD0405,2025-10-28,C0142,Backpack,Accessories,3,1440.9,5,Glasgow,Store,PayPal,Completed
+ORD0406,2025-03-25,C0219,Phone,Electronics,5,44.09,0,Leeds,Online,PayPal,Returned
+ORD0407,2025-01-11,C0222,Desk,Furniture,5,978.43,10,London,Store,PayPal,Returned
+ORD0408,2025-06-06,C0183,Headphones,Electronics,1,337.98,10,Bristol,Store,Bank Transfer,Completed
+ORD0409,2025-12-13,C0134,Backpack,Accessories,5,329.66,0,Liverpool,Marketplace,Card,Completed
+ORD0410,2025-11-08,C0073,Water Bottle,Accessories,6,843.5,10,Bristol,Marketplace,Card,Pending
+ORD0411,2025-06-16,C0221,Phone,Electronics,6,1482.58,15,Bristol,Store,Cash,Completed
+ORD0412,2025-11-04,C0104,Headphones,Electronics,4,1349.83,20,Glasgow,Marketplace,PayPal,Returned
+ORD0413,2025-08-03,C0104,Laptop,Electronics,8,1496.21,0,Liverpool,Marketplace,Card,Cancelled
+ORD0414,2025-04-24,C0176,Monitor,Electronics,4,516.72,15,Cardiff,Marketplace,Cash,Cancelled
+ORD0415,2025-04-03,C0076,Chair,Furniture,3,1261.44,10,Manchester,Store,PayPal,Returned
+ORD0416,2025-12-02,C0023,Chair,Furniture,3,1420.54,0,Leeds,Store,PayPal,Returned
+ORD0417,2025-07-10,C0067,Chair,Furniture,7,1182.77,0,Bristol,Store,Card,Pending
+ORD0418,2025-09-14,C0031,Laptop,Electronics,2,709.91,0,Liverpool,Marketplace,Cash,Pending
+ORD0419,2025-06-25,C0105,Laptop,Electronics,3,208.64,0,Cardiff,Online,Cash,Returned
+ORD0420,2025-04-01,C0081,Headphones,Electronics,2,732.91,15,London,Online,Bank Transfer,Completed
+ORD0421,2025-09-08,C0202,Desk,Furniture,3,865.69,0,Manchester,Online,Bank Transfer,Returned
+ORD0422,2025-07-16,C0002,Pen Pack,Stationery,7,645.25,5,London,Marketplace,PayPal,Returned
+ORD0423,2025-09-29,C0049,Notebook,Stationery,1,1338.33,20,London,Marketplace,Card,Returned
+ORD0424,2025-06-09,C0034,Desk,Furniture,4,1041.21,0,Manchester,Store,Cash,Completed
+ORD0425,2025-08-22,C0187,Phone,Electronics,1,449.41,0,Glasgow,Store,PayPal,Completed
+ORD0426,2025-07-26,C0005,Backpack,Accessories,6,1125.92,0,Leeds,Online,PayPal,Completed
+ORD0427,2025-11-30,C0203,Laptop,Electronics,3,187.37,15,London,Store,Cash,Cancelled
+ORD0428,2025-12-05,C0028,Monitor,Electronics,1,892.1,0,London,Online,Card,Pending
+ORD0429,2025-08-31,C0180,Backpack,Accessories,7,188.02,0,Birmingham,Online,Card,Completed
+ORD0430,2025-11-15,C0156,Pen Pack,Stationery,2,994.74,0,Birmingham,Store,Card,Cancelled
+ORD0431,2025-02-24,C0128,Monitor,Electronics,2,426.21,20,Leeds,Marketplace,PayPal,Completed
+ORD0432,2025-06-01,C0042,Water Bottle,Accessories,4,538.81,5,London,Marketplace,Bank Transfer,Completed
+ORD0433,2025-12-10,C0023,Backpack,Accessories,6,354.05,0,Manchester,Marketplace,Bank Transfer,Completed
+ORD0434,2025-05-12,C0165,Phone,Electronics,2,1086.17,0,Leeds,Store,Cash,Completed
+ORD0435,2025-01-21,C0219,Backpack,Accessories,1,152.41,0,Bristol,Store,Cash,Pending
+ORD0436,2025-01-05,C0219,Phone,Electronics,2,1277.32,0,Birmingham,Marketplace,PayPal,Completed
+ORD0437,2025-02-17,C0096,Notebook,Stationery,8,1432.77,0,Glasgow,Online,Card,Pending
+ORD0438,2025-12-20,C0218,Pen Pack,Stationery,8,409.93,5,Cardiff,Store,PayPal,Completed
+ORD0439,2025-03-23,C0027,Headphones,Electronics,1,1472.41,20,Liverpool,Marketplace,Bank Transfer,Cancelled
+ORD0440,2025-07-03,C0157,Backpack,Accessories,3,918.15,20,London,Marketplace,PayPal,Pending
+ORD0441,2025-01-24,C0017,Backpack,Accessories,2,1331.73,5,Bristol,Marketplace,Cash,Completed
+ORD0442,2025-06-23,C0133,Water Bottle,Accessories,4,1466.91,15,Manchester,Store,PayPal,Pending
+ORD0443,2025-10-13,C0229,Notebook,Stationery,7,225.54,20,London,Online,PayPal,Cancelled
+ORD0444,2025-09-09,C0083,Backpack,Accessories,8,1304.52,0,Leeds,Store,Cash,Completed
+ORD0445,2025-07-26,C0210,Water Bottle,Accessories,4,827.09,5,Leeds,Online,Bank Transfer,Pending
+ORD0446,2025-08-17,C0081,Monitor,Electronics,8,134.77,5,Manchester,Store,Card,Completed
+ORD0447,2025-01-01,C0212,Pen Pack,Stationery,7,56.64,10,Manchester,Marketplace,Cash,Cancelled
+ORD0448,2025-06-24,C0094,Water Bottle,Accessories,4,982.93,5,London,Online,Bank Transfer,Completed
+ORD0449,2025-08-20,C0030,Water Bottle,Accessories,8,1075.84,0,Manchester,Marketplace,PayPal,Completed
+ORD0450,2025-05-30,C0141,Notebook,Stationery,6,1245.34,20,Glasgow,Marketplace,Card,Completed
+ORD0451,2025-07-29,C0028,Headphones,Electronics,8,213.25,15,Bristol,Marketplace,PayPal,Completed
+ORD0452,2025-04-08,C0184,Phone,Electronics,7,325.74,20,Glasgow,Online,Bank Transfer,Completed
+ORD0453,2025-08-23,C0169,Monitor,Electronics,2,1158.9,5,Birmingham,Store,Card,Cancelled
+ORD0454,2025-09-18,C0200,Laptop,Electronics,7,1258.71,5,Birmingham,Marketplace,PayPal,Returned
+ORD0455,2025-11-07,C0226,Headphones,Electronics,2,582.95,10,Glasgow,Marketplace,Bank Transfer,Pending
+ORD0456,2025-05-31,C0116,Monitor,Electronics,4,412.57,0,Birmingham,Online,Bank Transfer,Cancelled
+ORD0457,2025-06-10,C0183,Water Bottle,Accessories,5,1265.08,10,Leeds,Online,PayPal,Cancelled
+ORD0458,2025-12-30,C0167,Chair,Furniture,6,1382.02,0,Birmingham,Marketplace,Cash,Returned
+ORD0459,2025-10-20,C0242,Phone,Electronics,6,844.73,10,Liverpool,Marketplace,Cash,Pending
+ORD0460,2025-01-28,C0172,Laptop,Electronics,2,40.83,0,London,Online,Cash,Completed
+ORD0461,2025-12-20,C0201,Chair,Furniture,5,222.2,0,Bristol,Online,Card,Completed
+ORD0462,2025-10-15,C0222,Backpack,Accessories,2,925.31,15,Leeds,Marketplace,Bank Transfer,Completed
+ORD0463,2025-07-15,C0100,Water Bottle,Accessories,5,1040.33,0,Liverpool,Marketplace,Cash,Cancelled
+ORD0464,2025-11-14,C0223,Laptop,Electronics,1,1116.27,0,Cardiff,Online,Cash,Cancelled
+ORD0465,2025-05-31,C0115,Water Bottle,Accessories,4,1164.89,0,Birmingham,Marketplace,Card,Completed
+ORD0466,2025-05-23,C0143,Headphones,Electronics,2,567.67,5,Bristol,Online,PayPal,Cancelled
+ORD0467,2025-03-21,C0011,Chair,Furniture,1,497.85,15,Birmingham,Store,Card,Returned
+ORD0468,2025-10-09,C0092,Monitor,Electronics,5,737.35,10,Manchester,Marketplace,Cash,Cancelled
+ORD0469,2025-09-16,C0041,Desk,Furniture,3,782.35,20,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0470,2025-06-19,C0085,Notebook,Stationery,4,1325.44,15,Glasgow,Store,PayPal,Cancelled
+ORD0471,2025-11-29,C0003,Water Bottle,Accessories,8,1494.96,20,Manchester,Marketplace,Cash,Pending
+ORD0472,2025-06-14,C0098,Desk,Furniture,4,1438.47,15,Manchester,Store,Cash,Cancelled
+ORD0473,2025-07-11,C0132,Chair,Furniture,1,1367.27,20,Cardiff,Store,Card,Completed
+ORD0474,2025-03-27,C0249,Desk,Furniture,6,772.3,0,London,Marketplace,Card,Completed
+ORD0475,2025-10-03,C0213,Desk,Furniture,7,1253.99,0,Liverpool,Marketplace,Card,Returned
+ORD0476,2025-01-20,C0023,Headphones,Electronics,1,690.46,0,Manchester,Online,PayPal,Completed
+ORD0477,2025-05-13,C0105,Water Bottle,Accessories,2,863.72,0,Liverpool,Store,Bank Transfer,Pending
+ORD0478,2025-10-01,C0002,Notebook,Stationery,1,586.08,0,Manchester,Marketplace,Card,Returned
+ORD0479,2025-05-29,C0202,Phone,Electronics,6,1392.29,0,Bristol,Marketplace,Card,Completed
+ORD0480,2025-01-16,C0122,Backpack,Accessories,7,594.48,15,Birmingham,Marketplace,PayPal,Completed
+ORD0481,2025-06-02,C0174,Pen Pack,Stationery,5,1440.32,0,Glasgow,Online,PayPal,Completed
+ORD0482,2025-10-03,C0141,Laptop,Electronics,1,860.36,5,Manchester,Store,PayPal,Returned
+ORD0483,2025-09-20,C0037,Notebook,Stationery,4,620.74,15,Birmingham,Online,PayPal,Cancelled
+ORD0484,2025-10-18,C0219,Chair,Furniture,4,174.59,15,London,Marketplace,Bank Transfer,Returned
+ORD0485,2025-05-09,C0026,Water Bottle,Accessories,2,438.11,0,Leeds,Marketplace,Bank Transfer,Completed
+ORD0486,2025-02-21,C0073,Notebook,Stationery,3,1007.93,0,Manchester,Online,Cash,Pending
+ORD0487,2025-12-22,C0150,Backpack,Accessories,6,925.66,0,Birmingham,Marketplace,Cash,Completed
+ORD0488,2025-04-24,C0183,Pen Pack,Stationery,3,10.23,0,Liverpool,Store,Cash,Completed
+ORD0489,2025-06-06,C0125,Notebook,Stationery,8,695.88,0,Manchester,Online,Card,Completed
+ORD0490,2025-02-09,C0187,Headphones,Electronics,4,397.06,15,Manchester,Online,Card,Cancelled
+ORD0491,2025-01-19,C0142,Monitor,Electronics,7,1154.49,0,Bristol,Marketplace,Bank Transfer,Returned
+ORD0492,2025-10-29,C0188,Headphones,Electronics,6,590.57,20,Bristol,Online,Bank Transfer,Cancelled
+ORD0493,2025-01-06,C0170,Water Bottle,Accessories,2,596.99,10,Leeds,Marketplace,PayPal,Cancelled
+ORD0494,2025-10-17,C0169,Headphones,Electronics,8,241.36,10,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0495,2025-02-02,C0068,Laptop,Electronics,4,1142.92,0,Glasgow,Online,Card,Returned
+ORD0496,2025-01-24,C0011,Desk,Furniture,6,583.98,5,Glasgow,Online,Cash,Returned
+ORD0497,2025-07-07,C0151,Chair,Furniture,3,566.86,5,Manchester,Marketplace,Cash,Pending
+ORD0498,2025-06-26,C0125,Desk,Furniture,7,531.29,20,Cardiff,Marketplace,Card,Cancelled
+ORD0499,2025-09-21,C0165,Headphones,Electronics,8,250.91,0,Bristol,Online,PayPal,Completed
+ORD0500,2025-03-02,C0170,Headphones,Electronics,6,904.22,20,Leeds,Store,Cash,Returned
+ORD0501,2025-04-18,C0152,Phone,Electronics,8,1013.82,5,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0502,2025-03-24,C0035,Desk,Furniture,1,194.44,10,London,Marketplace,PayPal,Completed
+ORD0503,2025-07-27,C0154,Headphones,Electronics,5,1383.9,10,London,Marketplace,Cash,Completed
+ORD0504,2025-09-04,C0044,Desk,Furniture,8,910.97,5,Leeds,Store,PayPal,Cancelled
+ORD0505,2025-06-25,C0237,Headphones,Electronics,5,254.08,15,Cardiff,Marketplace,Card,Completed
+ORD0506,2025-04-14,C0134,Pen Pack,Stationery,7,200.92,0,Liverpool,Online,Card,Completed
+ORD0507,2025-09-15,C0193,Backpack,Accessories,1,1317.0,10,Manchester,Online,Bank Transfer,Returned
+ORD0508,2025-12-14,C0167,Headphones,Electronics,1,1345.76,20,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0509,2025-09-04,C0203,Laptop,Electronics,7,346.54,20,Liverpool,Store,Card,Pending
+ORD0510,2025-02-12,C0073,Headphones,Electronics,5,717.28,0,Liverpool,Store,PayPal,Completed
+ORD0511,2025-12-02,C0053,Laptop,Electronics,2,781.08,5,Glasgow,Store,Cash,Completed
+ORD0512,2025-05-14,C0219,Headphones,Electronics,7,978.41,0,Liverpool,Marketplace,Cash,Cancelled
+ORD0513,2025-10-10,C0201,Chair,Furniture,7,1133.19,5,Cardiff,Online,Cash,Cancelled
+ORD0514,2025-10-23,C0089,Water Bottle,Accessories,8,382.91,0,Liverpool,Marketplace,PayPal,Returned
+ORD0515,2025-03-24,C0026,Phone,Electronics,4,671.55,15,Leeds,Marketplace,Bank Transfer,Completed
+ORD0516,2025-01-03,C0206,Water Bottle,Accessories,1,243.62,15,Manchester,Online,Bank Transfer,Cancelled
+ORD0517,2025-07-09,C0021,Pen Pack,Stationery,2,98.93,0,London,Marketplace,Bank Transfer,Pending
+ORD0518,2025-01-30,C0243,Monitor,Electronics,5,1068.27,10,Birmingham,Marketplace,Bank Transfer,Pending
+ORD0519,2025-09-23,C0074,Laptop,Electronics,4,1276.3,20,Leeds,Online,PayPal,Cancelled
+ORD0520,2025-01-01,C0250,Headphones,Electronics,1,541.53,15,Birmingham,Online,Cash,Pending
+ORD0521,2025-09-23,C0004,Notebook,Stationery,7,609.96,0,Manchester,Online,Cash,Returned
+ORD0522,2025-05-22,C0058,Water Bottle,Accessories,6,523.17,20,Leeds,Store,Bank Transfer,Cancelled
+ORD0523,2025-02-24,C0144,Laptop,Electronics,5,265.03,10,Manchester,Marketplace,Cash,Completed
+ORD0524,2025-10-22,C0065,Phone,Electronics,5,1314.54,20,Cardiff,Store,Bank Transfer,Completed
+ORD0525,2025-01-15,C0124,Notebook,Stationery,8,1023.35,10,Manchester,Store,Card,Pending
+ORD0526,2025-06-30,C0133,Desk,Furniture,4,1200.84,5,London,Marketplace,Cash,Completed
+ORD0527,2025-06-25,C0020,Chair,Furniture,2,600.2,15,Birmingham,Store,Cash,Completed
+ORD0528,2025-12-16,C0239,Desk,Furniture,5,276.63,15,Leeds,Store,PayPal,Completed
+ORD0529,2025-05-08,C0215,Desk,Furniture,5,312.55,0,Glasgow,Online,Card,Completed
+ORD0530,2025-10-05,C0246,Phone,Electronics,8,921.9,20,London,Store,Cash,Cancelled
+ORD0531,2025-05-21,C0126,Notebook,Stationery,8,1347.49,10,Birmingham,Marketplace,Cash,Pending
+ORD0532,2025-08-05,C0123,Desk,Furniture,3,84.06,20,London,Marketplace,Cash,Pending
+ORD0533,2025-09-23,C0118,Headphones,Electronics,8,1464.83,15,Glasgow,Marketplace,Card,Completed
+ORD0534,2025-07-05,C0157,Desk,Furniture,7,872.77,0,Bristol,Online,Cash,Completed
+ORD0535,2025-07-07,C0048,Chair,Furniture,8,1437.91,0,Cardiff,Store,PayPal,Pending
+ORD0536,2025-08-19,C0047,Notebook,Stationery,6,1281.93,0,Birmingham,Marketplace,PayPal,Completed
+ORD0537,2025-07-15,C0051,Chair,Furniture,4,834.34,20,Birmingham,Marketplace,PayPal,Pending
+ORD0538,2025-11-19,C0133,Laptop,Electronics,3,634.02,0,Glasgow,Store,Cash,Completed
+ORD0539,2025-03-25,C0016,Water Bottle,Accessories,1,599.41,15,Leeds,Store,Bank Transfer,Returned
+ORD0540,2025-07-04,C0093,Phone,Electronics,8,1117.66,0,Bristol,Store,Card,Pending
+ORD0541,2025-04-12,C0148,Phone,Electronics,6,1301.45,10,Birmingham,Store,Cash,Completed
+ORD0542,2025-02-10,C0098,Water Bottle,Accessories,8,1162.79,5,Bristol,Store,PayPal,Completed
+ORD0543,2025-07-27,C0218,Notebook,Stationery,7,948.02,10,Manchester,Online,PayPal,Completed
+ORD0544,2025-12-30,C0069,Desk,Furniture,6,477.37,0,Liverpool,Store,Bank Transfer,Completed
+ORD0545,2025-01-12,C0033,Monitor,Electronics,8,622.74,0,Leeds,Marketplace,Cash,Returned
+ORD0546,2025-02-18,C0017,Phone,Electronics,4,252.86,0,Cardiff,Marketplace,Card,Completed
+ORD0547,2025-03-21,C0022,Pen Pack,Stationery,2,158.58,10,Liverpool,Store,PayPal,Completed
+ORD0548,2025-09-27,C0215,Chair,Furniture,8,940.84,0,Birmingham,Online,Card,Returned
+ORD0549,2025-10-04,C0240,Notebook,Stationery,6,1296.77,5,Bristol,Marketplace,Bank Transfer,Completed
+ORD0550,2025-11-20,C0192,Water Bottle,Accessories,3,887.47,5,Liverpool,Marketplace,Cash,Completed
+ORD0551,2025-06-07,C0094,Backpack,Accessories,4,1207.65,5,Liverpool,Store,PayPal,Completed
+ORD0552,2025-03-11,C0089,Laptop,Electronics,1,786.4,20,Bristol,Store,Card,Returned
+ORD0553,2025-08-09,C0205,Backpack,Accessories,8,451.52,20,Bristol,Marketplace,PayPal,Completed
+ORD0554,2025-08-12,C0102,Water Bottle,Accessories,6,285.29,10,Leeds,Online,Bank Transfer,Pending
+ORD0555,2025-05-03,C0133,Desk,Furniture,5,121.58,15,Bristol,Store,Cash,Pending
+ORD0556,2025-02-26,C0164,Desk,Furniture,2,276.06,0,Cardiff,Marketplace,Bank Transfer,Completed
+ORD0557,2025-03-19,C0013,Monitor,Electronics,8,284.12,0,London,Online,Card,Completed
+ORD0558,2025-01-05,C0060,Chair,Furniture,3,1073.65,15,Manchester,Online,Card,Pending
+ORD0559,2025-09-13,C0096,Desk,Furniture,6,632.1,20,Cardiff,Marketplace,Card,Completed
+ORD0560,2025-07-20,C0019,Phone,Electronics,3,86.89,20,Cardiff,Online,PayPal,Completed
+ORD0561,2025-05-08,C0099,Pen Pack,Stationery,1,185.58,20,Cardiff,Online,Card,Completed
+ORD0562,2025-08-31,C0100,Backpack,Accessories,2,783.15,0,Bristol,Store,PayPal,Returned
+ORD0563,2025-06-02,C0051,Laptop,Electronics,2,382.21,15,Glasgow,Online,PayPal,Completed
+ORD0564,2025-05-22,C0150,Desk,Furniture,7,488.8,0,Manchester,Store,PayPal,Completed
+ORD0565,2025-07-10,C0198,Laptop,Electronics,8,1033.54,0,Manchester,Online,PayPal,Pending
+ORD0566,2025-11-17,C0016,Phone,Electronics,6,1396.48,20,London,Store,PayPal,Returned
+ORD0567,2025-06-12,C0143,Water Bottle,Accessories,2,191.36,0,Glasgow,Store,PayPal,Completed
+ORD0568,2025-01-21,C0125,Pen Pack,Stationery,6,1087.43,0,Cardiff,Marketplace,Cash,Cancelled
+ORD0569,2025-06-28,C0083,Backpack,Accessories,4,851.35,10,Cardiff,Store,PayPal,Completed
+ORD0570,2025-05-15,C0139,Water Bottle,Accessories,3,675.73,20,Glasgow,Store,Card,Returned
+ORD0571,2025-11-14,C0220,Water Bottle,Accessories,7,1101.29,0,Glasgow,Marketplace,PayPal,Completed
+ORD0572,2025-09-12,C0197,Phone,Electronics,7,287.23,15,Birmingham,Marketplace,Cash,Completed
+ORD0573,2025-12-04,C0018,Pen Pack,Stationery,6,168.36,10,London,Online,PayPal,Completed
+ORD0574,2025-01-17,C0147,Desk,Furniture,2,729.6,0,Liverpool,Marketplace,Bank Transfer,Cancelled
+ORD0575,2025-11-07,C0184,Monitor,Electronics,5,76.48,0,Manchester,Online,PayPal,Returned
+ORD0576,2025-02-01,C0093,Backpack,Accessories,2,703.68,15,Liverpool,Store,Card,Cancelled
+ORD0577,2025-06-05,C0020,Chair,Furniture,1,1102.25,20,Leeds,Marketplace,Card,Completed
+ORD0578,2025-12-03,C0064,Desk,Furniture,7,286.62,10,Birmingham,Marketplace,Bank Transfer,Returned
+ORD0579,2025-12-07,C0110,Phone,Electronics,6,1012.72,15,Manchester,Online,PayPal,Cancelled
+ORD0580,2025-11-04,C0114,Pen Pack,Stationery,6,987.33,10,Glasgow,Store,Cash,Completed
+ORD0581,2025-11-08,C0062,Pen Pack,Stationery,7,1239.75,0,Leeds,Store,Cash,Completed
+ORD0582,2025-01-18,C0073,Backpack,Accessories,8,1439.86,0,London,Marketplace,PayPal,Completed
+ORD0583,2025-06-11,C0006,Laptop,Electronics,5,1476.64,0,Bristol,Marketplace,PayPal,Completed
+ORD0584,2025-05-16,C0094,Laptop,Electronics,8,535.42,0,Leeds,Online,Cash,Completed
+ORD0585,2025-02-09,C0186,Phone,Electronics,7,854.89,0,Glasgow,Store,PayPal,Pending
+ORD0586,2025-01-20,C0188,Monitor,Electronics,2,894.06,0,Liverpool,Online,Card,Completed
+ORD0587,2025-03-03,C0223,Notebook,Stationery,7,626.53,20,Leeds,Marketplace,Card,Returned
+ORD0588,2025-06-13,C0139,Pen Pack,Stationery,1,459.26,0,Birmingham,Store,PayPal,Completed
+ORD0589,2025-11-01,C0148,Laptop,Electronics,7,1456.65,20,Manchester,Online,Bank Transfer,Completed
+ORD0590,2025-09-01,C0147,Pen Pack,Stationery,3,200.89,0,London,Marketplace,Bank Transfer,Completed
+ORD0591,2025-12-24,C0034,Phone,Electronics,7,754.23,20,Birmingham,Store,PayPal,Pending
+ORD0592,2025-09-26,C0064,Pen Pack,Stationery,4,843.07,15,Leeds,Online,Cash,Pending
+ORD0593,2025-08-05,C0094,Notebook,Stationery,2,171.46,5,Glasgow,Online,Cash,Completed
+ORD0594,2025-06-29,C0158,Monitor,Electronics,1,1155.21,0,Cardiff,Marketplace,PayPal,Pending
+ORD0595,2025-03-21,C0194,Laptop,Electronics,4,301.93,0,Manchester,Online,Card,Completed
+ORD0596,2025-05-28,C0004,Monitor,Electronics,3,1303.52,20,Glasgow,Marketplace,Card,Completed
+ORD0597,2025-10-03,C0055,Backpack,Accessories,8,37.05,0,Leeds,Marketplace,Cash,Cancelled
+ORD0598,2025-01-10,C0097,Backpack,Accessories,3,1043.52,15,London,Store,PayPal,Completed
+ORD0599,2025-05-19,C0014,Chair,Furniture,4,1184.42,10,Cardiff,Marketplace,Card,Completed
+ORD0600,2025-07-04,C0222,Pen Pack,Stationery,5,995.48,15,Manchester,Online,Cash,Returned
+ORD0601,2025-12-30,C0026,Pen Pack,Stationery,4,1469.75,10,Glasgow,Store,Card,Completed
+ORD0602,2025-01-12,C0011,Desk,Furniture,8,842.35,15,Leeds,Marketplace,Cash,Completed
+ORD0603,2025-06-27,C0176,Backpack,Accessories,7,1117.35,0,Glasgow,Store,Cash,Completed
+ORD0604,2025-05-12,C0225,Water Bottle,Accessories,5,1218.4,15,Liverpool,Online,Cash,Completed
+ORD0605,2025-03-12,C0023,Headphones,Electronics,6,1346.07,15,Liverpool,Marketplace,PayPal,Pending
+ORD0606,2025-11-06,C0085,Desk,Furniture,3,641.42,0,Cardiff,Marketplace,PayPal,Completed
+ORD0607,2025-12-19,C0181,Headphones,Electronics,4,1294.29,0,Birmingham,Store,PayPal,Returned
+ORD0608,2025-09-30,C0243,Monitor,Electronics,3,478.29,10,Manchester,Online,Cash,Completed
+ORD0609,2025-07-30,C0078,Laptop,Electronics,6,1320.56,5,Cardiff,Marketplace,Cash,Completed
+ORD0610,2025-11-10,C0158,Desk,Furniture,2,199.92,0,Bristol,Marketplace,PayPal,Cancelled
+ORD0611,2025-02-10,C0177,Desk,Furniture,4,1032.0,0,Cardiff,Online,Bank Transfer,Returned
+ORD0612,2025-08-31,C0036,Notebook,Stationery,3,1278.64,5,Birmingham,Online,PayPal,Completed
+ORD0613,2025-04-24,C0191,Pen Pack,Stationery,1,1388.38,5,Leeds,Online,Card,Completed
+ORD0614,2025-08-23,C0228,Backpack,Accessories,8,1032.73,20,Leeds,Store,Bank Transfer,Completed
+ORD0615,2025-11-10,C0241,Monitor,Electronics,7,1081.14,5,London,Marketplace,Card,Pending
+ORD0616,2025-09-23,C0138,Backpack,Accessories,1,1317.04,0,Liverpool,Marketplace,Card,Cancelled
+ORD0617,2025-07-23,C0227,Pen Pack,Stationery,1,287.21,5,Bristol,Store,Bank Transfer,Completed
+ORD0618,2025-12-20,C0133,Pen Pack,Stationery,5,920.86,0,Birmingham,Store,Bank Transfer,Completed
+ORD0619,2025-12-23,C0140,Water Bottle,Accessories,2,272.12,10,Birmingham,Store,Bank Transfer,Completed
+ORD0620,2025-12-31,C0230,Backpack,Accessories,1,270.78,10,Leeds,Store,Card,Completed
+ORD0621,2025-02-16,C0030,Notebook,Stationery,3,1078.41,0,Cardiff,Marketplace,Cash,Completed
+ORD0622,2025-11-10,C0244,Water Bottle,Accessories,7,1091.13,10,Birmingham,Store,Bank Transfer,Completed
+ORD0623,2025-03-18,C0042,Headphones,Electronics,6,849.54,15,Birmingham,Online,Card,Pending
+ORD0624,2025-05-28,C0161,Chair,Furniture,5,1096.05,5,Birmingham,Online,PayPal,Completed
+ORD0625,2025-09-13,C0140,Laptop,Electronics,5,21.28,5,London,Marketplace,Bank Transfer,Completed
+ORD0626,2025-02-10,C0154,Desk,Furniture,8,682.25,5,London,Online,Cash,Cancelled
+ORD0627,2025-01-29,C0168,Water Bottle,Accessories,4,76.23,0,Glasgow,Online,PayPal,Completed
+ORD0628,2025-01-26,C0028,Monitor,Electronics,5,498.67,0,Liverpool,Online,PayPal,Returned
+ORD0629,2025-10-24,C0093,Chair,Furniture,3,1449.54,15,London,Online,Cash,Completed
+ORD0630,2025-08-07,C0216,Notebook,Stationery,7,1230.94,20,Manchester,Store,Bank Transfer,Completed
+ORD0631,2025-09-26,C0054,Phone,Electronics,5,495.83,5,Leeds,Marketplace,Card,Completed
+ORD0632,2025-11-06,C0240,Monitor,Electronics,2,727.04,15,Bristol,Store,Cash,Completed
+ORD0633,2025-10-16,C0128,Water Bottle,Accessories,6,1390.88,10,Cardiff,Store,PayPal,Cancelled
+ORD0634,2025-03-02,C0007,Desk,Furniture,5,1468.95,0,Cardiff,Marketplace,Card,Returned
+ORD0635,2025-06-29,C0144,Desk,Furniture,7,622.82,0,Leeds,Online,PayPal,Returned
+ORD0636,2025-06-03,C0130,Chair,Furniture,5,1185.92,0,Glasgow,Online,Card,Returned
+ORD0637,2025-11-12,C0246,Notebook,Stationery,6,595.89,10,London,Online,PayPal,Completed
+ORD0638,2025-01-19,C0166,Notebook,Stationery,8,1374.5,20,Birmingham,Store,PayPal,Returned
+ORD0639,2025-07-31,C0238,Backpack,Accessories,6,695.32,20,London,Marketplace,Cash,Cancelled
+ORD0640,2025-06-19,C0205,Notebook,Stationery,1,314.77,15,Glasgow,Online,PayPal,Completed
+ORD0641,2025-10-01,C0216,Laptop,Electronics,6,1475.48,15,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0642,2025-06-07,C0181,Monitor,Electronics,2,1297.3,20,Glasgow,Marketplace,Card,Completed
+ORD0643,2025-07-10,C0116,Pen Pack,Stationery,2,747.09,0,Bristol,Online,Cash,Completed
+ORD0644,2025-04-14,C0234,Phone,Electronics,6,1178.06,20,Manchester,Store,Card,Pending
+ORD0645,2025-09-26,C0080,Water Bottle,Accessories,3,287.75,5,Glasgow,Online,Card,Cancelled
+ORD0646,2025-07-18,C0183,Headphones,Electronics,4,1087.68,5,Manchester,Online,Cash,Completed
+ORD0647,2025-02-22,C0134,Monitor,Electronics,2,501.93,0,Bristol,Online,Cash,Returned
+ORD0648,2025-05-22,C0137,Desk,Furniture,6,303.23,0,Glasgow,Store,Card,Completed
+ORD0649,2025-11-15,C0144,Headphones,Electronics,3,412.63,0,Manchester,Online,Cash,Cancelled
+ORD0650,2025-05-26,C0147,Notebook,Stationery,5,214.91,15,Leeds,Online,Card,Completed
+ORD0651,2025-03-08,C0008,Monitor,Electronics,6,812.24,0,Cardiff,Marketplace,Card,Completed
+ORD0652,2025-04-02,C0181,Pen Pack,Stationery,1,131.92,5,Cardiff,Marketplace,Cash,Completed
+ORD0653,2025-10-01,C0021,Notebook,Stationery,4,1070.21,15,Cardiff,Marketplace,PayPal,Completed
+ORD0654,2025-11-26,C0182,Backpack,Accessories,2,685.01,15,Cardiff,Store,PayPal,Completed
+ORD0655,2025-04-04,C0180,Headphones,Electronics,5,1369.55,5,Glasgow,Store,Bank Transfer,Pending
+ORD0656,2025-09-03,C0119,Laptop,Electronics,2,714.58,0,Birmingham,Store,Cash,Cancelled
+ORD0657,2025-02-24,C0084,Monitor,Electronics,3,763.4,5,Manchester,Store,Bank Transfer,Pending
+ORD0658,2025-10-08,C0041,Monitor,Electronics,7,360.15,0,Cardiff,Store,Card,Completed
+ORD0659,2025-10-18,C0202,Desk,Furniture,7,1177.12,5,Glasgow,Marketplace,PayPal,Completed
+ORD0660,2025-08-26,C0084,Phone,Electronics,8,174.14,10,Manchester,Store,PayPal,Completed
+ORD0661,2025-11-02,C0198,Pen Pack,Stationery,2,898.59,15,Liverpool,Store,Bank Transfer,Returned
+ORD0662,2025-10-25,C0232,Laptop,Electronics,2,328.76,0,London,Online,PayPal,Pending
+ORD0663,2025-08-17,C0051,Water Bottle,Accessories,5,586.8,10,Leeds,Marketplace,Cash,Completed
+ORD0664,2025-06-26,C0023,Monitor,Electronics,5,1378.0,5,London,Marketplace,Bank Transfer,Completed
+ORD0665,2025-01-28,C0001,Chair,Furniture,1,555.73,10,Glasgow,Online,Cash,Completed
+ORD0666,2025-11-17,C0082,Desk,Furniture,7,1054.23,5,Liverpool,Store,Bank Transfer,Pending
+ORD0667,2025-03-13,C0049,Water Bottle,Accessories,4,994.74,5,Liverpool,Store,Bank Transfer,Completed
+ORD0668,2025-11-28,C0005,Chair,Furniture,3,204.01,0,Birmingham,Marketplace,Bank Transfer,Returned
+ORD0669,2025-08-01,C0221,Pen Pack,Stationery,3,129.74,15,Cardiff,Marketplace,Bank Transfer,Cancelled
+ORD0670,2025-08-19,C0099,Headphones,Electronics,8,765.59,10,Glasgow,Online,PayPal,Pending
+ORD0671,2025-05-02,C0183,Monitor,Electronics,1,868.17,20,Bristol,Store,Cash,Completed
+ORD0672,2025-10-25,C0124,Laptop,Electronics,8,1058.21,0,Manchester,Online,Cash,Pending
+ORD0673,2025-02-15,C0063,Water Bottle,Accessories,2,786.47,10,Cardiff,Marketplace,Card,Returned
+ORD0674,2025-10-01,C0200,Water Bottle,Accessories,5,920.72,0,London,Store,Bank Transfer,Cancelled
+ORD0675,2025-05-31,C0075,Backpack,Accessories,6,633.26,20,Birmingham,Online,Cash,Returned
+ORD0676,2025-10-24,C0044,Monitor,Electronics,5,94.94,5,London,Marketplace,Cash,Returned
+ORD0677,2025-03-06,C0130,Monitor,Electronics,1,432.36,0,Manchester,Store,Cash,Completed
+ORD0678,2025-01-08,C0190,Monitor,Electronics,5,415.0,0,Manchester,Marketplace,PayPal,Cancelled
+ORD0679,2025-05-14,C0201,Headphones,Electronics,8,556.54,0,Leeds,Store,PayPal,Cancelled
+ORD0680,2025-11-01,C0240,Laptop,Electronics,6,1476.16,0,Birmingham,Store,Bank Transfer,Pending
+ORD0681,2025-04-18,C0148,Desk,Furniture,8,1089.82,0,Glasgow,Online,Cash,Completed
+ORD0682,2025-06-04,C0122,Laptop,Electronics,3,697.63,5,Leeds,Store,Bank Transfer,Pending
+ORD0683,2025-01-07,C0074,Chair,Furniture,3,797.07,5,Cardiff,Store,Cash,Cancelled
+ORD0684,2025-07-01,C0245,Laptop,Electronics,2,1376.82,15,Liverpool,Marketplace,Cash,Completed
+ORD0685,2025-12-02,C0150,Chair,Furniture,5,1204.07,0,Liverpool,Store,PayPal,Returned
+ORD0686,2025-12-20,C0047,Monitor,Electronics,4,781.37,15,Glasgow,Marketplace,Card,Returned
+ORD0687,2025-09-26,C0027,Laptop,Electronics,2,20.91,0,Cardiff,Store,PayPal,Returned
+ORD0688,2025-11-14,C0024,Chair,Furniture,5,292.04,0,London,Marketplace,PayPal,Cancelled
+ORD0689,2025-03-08,C0097,Phone,Electronics,2,132.32,10,Birmingham,Online,PayPal,Completed
+ORD0690,2025-11-24,C0117,Chair,Furniture,8,991.74,0,Bristol,Store,Cash,Completed
+ORD0691,2025-07-15,C0100,Headphones,Electronics,2,418.1,0,Glasgow,Online,Cash,Completed
+ORD0692,2025-11-09,C0101,Headphones,Electronics,8,106.89,0,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0693,2025-02-24,C0234,Headphones,Electronics,7,329.92,15,Cardiff,Marketplace,Cash,Completed
+ORD0694,2025-05-09,C0199,Laptop,Electronics,2,108.41,15,Cardiff,Online,Bank Transfer,Completed
+ORD0695,2025-03-19,C0180,Laptop,Electronics,1,997.91,0,Glasgow,Store,Card,Cancelled
+ORD0696,2025-02-05,C0139,Backpack,Accessories,8,655.78,20,Leeds,Online,Bank Transfer,Returned
+ORD0697,2025-06-20,C0175,Backpack,Accessories,2,852.16,0,Bristol,Store,Card,Returned
+ORD0698,2025-02-11,C0216,Phone,Electronics,6,803.34,0,Cardiff,Store,PayPal,Completed
+ORD0699,2025-04-08,C0077,Water Bottle,Accessories,1,1451.37,15,Liverpool,Online,Cash,Pending
+ORD0700,2025-01-19,C0050,Phone,Electronics,8,1103.78,0,London,Marketplace,PayPal,Pending
+ORD0701,2025-06-07,C0128,Pen Pack,Stationery,2,1189.73,15,Cardiff,Online,Card,Completed
+ORD0702,2025-07-27,C0031,Laptop,Electronics,6,1182.3,0,Leeds,Marketplace,Bank Transfer,Returned
+ORD0703,2025-02-06,C0010,Water Bottle,Accessories,3,1112.35,0,Birmingham,Store,Card,Pending
+ORD0704,2025-03-08,C0004,Monitor,Electronics,1,366.3,15,Birmingham,Marketplace,Card,Completed
+ORD0705,2025-10-30,C0017,Phone,Electronics,8,918.01,20,Manchester,Online,Bank Transfer,Cancelled
+ORD0706,2025-08-07,C0087,Monitor,Electronics,4,97.48,0,Liverpool,Store,Card,Returned
+ORD0707,2025-04-20,C0196,Monitor,Electronics,3,484.42,20,London,Marketplace,PayPal,Completed
+ORD0708,2025-08-01,C0044,Phone,Electronics,2,413.02,20,Glasgow,Marketplace,PayPal,Pending
+ORD0709,2025-11-20,C0157,Desk,Furniture,1,202.66,20,Liverpool,Online,Card,Pending
+ORD0710,2025-12-28,C0167,Phone,Electronics,1,13.81,0,Bristol,Store,Bank Transfer,Returned
+ORD0711,2025-09-25,C0116,Headphones,Electronics,4,217.2,0,Liverpool,Online,PayPal,Cancelled
+ORD0712,2025-02-15,C0161,Laptop,Electronics,3,1076.65,10,Bristol,Store,Bank Transfer,Completed
+ORD0713,2025-02-18,C0159,Water Bottle,Accessories,4,290.28,10,Glasgow,Marketplace,PayPal,Pending
+ORD0714,2025-03-18,C0176,Desk,Furniture,5,82.44,0,Cardiff,Store,PayPal,Completed
+ORD0715,2025-04-18,C0112,Laptop,Electronics,1,968.36,0,Bristol,Store,Bank Transfer,Completed
+ORD0716,2025-03-22,C0202,Phone,Electronics,1,1387.52,0,London,Store,Card,Completed
+ORD0717,2025-08-03,C0051,Desk,Furniture,8,890.28,0,Glasgow,Online,Card,Completed
+ORD0718,2025-04-13,C0097,Desk,Furniture,2,357.97,5,Leeds,Online,Bank Transfer,Cancelled
+ORD0719,2025-04-21,C0238,Backpack,Accessories,1,1336.06,0,Cardiff,Online,Bank Transfer,Completed
+ORD0720,2025-07-03,C0250,Headphones,Electronics,8,1080.57,15,Bristol,Online,Cash,Completed
+ORD0721,2025-08-27,C0118,Laptop,Electronics,1,423.06,0,Liverpool,Online,Cash,Completed
+ORD0722,2025-11-10,C0232,Chair,Furniture,3,1184.95,15,Birmingham,Marketplace,PayPal,Completed
+ORD0723,2025-10-30,C0122,Pen Pack,Stationery,8,1293.71,0,Cardiff,Store,Card,Returned
+ORD0724,2025-10-24,C0057,Pen Pack,Stationery,4,374.0,5,Birmingham,Marketplace,Card,Pending
+ORD0725,2025-09-16,C0009,Laptop,Electronics,1,1486.94,15,Liverpool,Marketplace,Bank Transfer,Pending
+ORD0726,2025-10-13,C0193,Phone,Electronics,8,744.44,0,London,Marketplace,Bank Transfer,Completed
+ORD0727,2025-02-16,C0005,Headphones,Electronics,6,445.8,15,Cardiff,Marketplace,Cash,Completed
+ORD0728,2025-03-12,C0224,Backpack,Accessories,1,1464.7,5,Liverpool,Online,Cash,Returned
+ORD0729,2025-07-17,C0229,Backpack,Accessories,1,1290.99,0,Glasgow,Marketplace,Card,Completed
+ORD0730,2025-10-05,C0148,Pen Pack,Stationery,5,1047.99,10,Leeds,Marketplace,Card,Cancelled
+ORD0731,2025-07-06,C0228,Notebook,Stationery,1,773.56,15,London,Online,Bank Transfer,Completed
+ORD0732,2025-11-28,C0144,Backpack,Accessories,1,550.26,0,Manchester,Marketplace,PayPal,Completed
+ORD0733,2025-09-02,C0189,Notebook,Stationery,4,810.83,15,Leeds,Marketplace,PayPal,Completed
+ORD0734,2025-05-22,C0014,Notebook,Stationery,5,756.84,5,Manchester,Store,Cash,Pending
+ORD0735,2025-12-14,C0212,Backpack,Accessories,2,706.84,10,Bristol,Store,Cash,Returned
+ORD0736,2025-02-14,C0021,Phone,Electronics,4,1338.18,5,Liverpool,Online,Cash,Completed
+ORD0737,2025-03-17,C0128,Phone,Electronics,3,416.09,15,Birmingham,Online,Card,Completed
+ORD0738,2025-08-16,C0189,Pen Pack,Stationery,3,712.44,5,London,Store,PayPal,Completed
+ORD0739,2025-11-27,C0086,Laptop,Electronics,4,1252.92,10,Liverpool,Marketplace,Cash,Returned
+ORD0740,2025-09-29,C0216,Notebook,Stationery,8,891.26,15,Cardiff,Store,Cash,Cancelled
+ORD0741,2025-04-27,C0124,Headphones,Electronics,5,260.09,0,Glasgow,Store,Card,Completed
+ORD0742,2025-11-13,C0237,Notebook,Stationery,5,685.52,0,Birmingham,Marketplace,Cash,Completed
+ORD0743,2025-01-22,C0082,Headphones,Electronics,3,244.4,0,Birmingham,Store,Cash,Completed
+ORD0744,2025-12-07,C0082,Headphones,Electronics,4,845.04,0,Glasgow,Online,Cash,Pending
+ORD0745,2025-01-13,C0104,Water Bottle,Accessories,3,801.86,0,Cardiff,Online,Bank Transfer,Completed
+ORD0746,2025-09-17,C0085,Headphones,Electronics,1,1455.31,10,Bristol,Store,Cash,Cancelled
+ORD0747,2025-09-03,C0231,Headphones,Electronics,8,510.01,0,London,Online,Card,Completed
+ORD0748,2025-08-17,C0092,Laptop,Electronics,7,927.43,0,Manchester,Store,Card,Cancelled
+ORD0749,2025-05-23,C0051,Desk,Furniture,4,1172.58,20,London,Online,Bank Transfer,Returned
+ORD0750,2025-11-05,C0155,Phone,Electronics,7,294.09,0,London,Marketplace,Cash,Pending
+ORD0751,2025-01-07,C0073,Headphones,Electronics,7,556.34,0,Glasgow,Store,Cash,Pending
+ORD0752,2025-08-01,C0206,Water Bottle,Accessories,2,325.9,5,Cardiff,Store,PayPal,Returned
+ORD0753,2025-11-03,C0023,Pen Pack,Stationery,7,211.93,10,Birmingham,Online,Cash,Pending
+ORD0754,2025-07-12,C0023,Water Bottle,Accessories,6,101.98,10,London,Store,Cash,Pending
+ORD0755,2025-03-12,C0052,Headphones,Electronics,8,1066.24,20,Birmingham,Store,Cash,Cancelled
+ORD0756,2025-10-27,C0078,Backpack,Accessories,1,1234.73,0,Cardiff,Marketplace,Bank Transfer,Completed
+ORD0757,2025-11-24,C0214,Laptop,Electronics,1,233.57,0,Cardiff,Online,Cash,Pending
+ORD0758,2025-05-06,C0008,Headphones,Electronics,8,1360.47,15,Manchester,Store,Bank Transfer,Completed
+ORD0759,2025-08-12,C0223,Monitor,Electronics,6,872.86,10,Bristol,Marketplace,Bank Transfer,Returned
+ORD0760,2025-01-09,C0217,Phone,Electronics,6,770.25,10,Bristol,Online,Card,Completed
+ORD0761,2025-07-02,C0042,Notebook,Stationery,8,1317.84,0,London,Store,Cash,Pending
+ORD0762,2025-11-24,C0240,Notebook,Stationery,1,436.91,10,Manchester,Marketplace,PayPal,Returned
+ORD0763,2025-10-06,C0083,Headphones,Electronics,2,899.35,0,Glasgow,Marketplace,Cash,Completed
+ORD0764,2025-03-15,C0004,Notebook,Stationery,2,803.03,0,Birmingham,Marketplace,Cash,Completed
+ORD0765,2025-02-22,C0056,Backpack,Accessories,7,512.45,0,Birmingham,Marketplace,PayPal,Completed
+ORD0766,2025-03-01,C0210,Water Bottle,Accessories,2,627.77,0,Birmingham,Online,Bank Transfer,Completed
+ORD0767,2025-11-02,C0134,Chair,Furniture,6,211.1,5,Glasgow,Online,Cash,Completed
+ORD0768,2025-03-14,C0177,Phone,Electronics,4,195.69,15,Leeds,Store,PayPal,Completed
+ORD0769,2025-02-27,C0020,Headphones,Electronics,2,638.93,20,London,Store,Bank Transfer,Completed
+ORD0770,2025-09-20,C0152,Desk,Furniture,2,52.09,15,London,Store,Card,Completed
+ORD0771,2025-02-19,C0201,Laptop,Electronics,2,454.56,0,Manchester,Marketplace,PayPal,Cancelled
+ORD0772,2025-02-16,C0038,Desk,Furniture,3,1006.89,0,Bristol,Marketplace,Cash,Completed
+ORD0773,2025-02-20,C0210,Headphones,Electronics,4,758.85,0,London,Marketplace,PayPal,Returned
+ORD0774,2025-10-03,C0002,Desk,Furniture,5,260.14,20,Manchester,Online,Bank Transfer,Completed
+ORD0775,2025-04-03,C0214,Monitor,Electronics,3,661.18,0,Glasgow,Store,Bank Transfer,Completed
+ORD0776,2025-06-10,C0032,Water Bottle,Accessories,4,613.14,20,Cardiff,Online,PayPal,Pending
+ORD0777,2025-02-12,C0084,Notebook,Stationery,5,837.03,0,Cardiff,Online,Bank Transfer,Completed
+ORD0778,2025-08-16,C0058,Backpack,Accessories,5,1031.51,20,Liverpool,Store,Bank Transfer,Completed
+ORD0779,2025-04-02,C0004,Phone,Electronics,8,1408.81,0,Cardiff,Marketplace,Card,Pending
+ORD0780,2025-07-25,C0178,Backpack,Accessories,2,181.47,5,Manchester,Marketplace,PayPal,Completed
+ORD0781,2025-07-26,C0032,Notebook,Stationery,4,509.93,10,Leeds,Store,Bank Transfer,Completed
+ORD0782,2025-11-26,C0242,Monitor,Electronics,5,1135.19,20,Liverpool,Store,Bank Transfer,Returned
+ORD0783,2025-05-23,C0038,Monitor,Electronics,7,1481.32,10,Cardiff,Online,Card,Completed
+ORD0784,2025-01-16,C0026,Backpack,Accessories,8,348.54,0,London,Online,Bank Transfer,Returned
+ORD0785,2025-06-17,C0040,Laptop,Electronics,3,575.8,15,Bristol,Marketplace,Card,Completed
+ORD0786,2025-05-31,C0170,Water Bottle,Accessories,8,1189.72,0,Cardiff,Store,Cash,Cancelled
+ORD0787,2025-08-09,C0226,Notebook,Stationery,1,1429.01,0,Manchester,Store,Bank Transfer,Completed
+ORD0788,2025-04-01,C0143,Pen Pack,Stationery,8,691.11,0,Bristol,Marketplace,PayPal,Pending
+ORD0789,2025-09-07,C0196,Pen Pack,Stationery,3,470.75,5,Manchester,Marketplace,Bank Transfer,Returned
+ORD0790,2025-03-22,C0130,Water Bottle,Accessories,8,715.44,20,London,Store,Cash,Pending
+ORD0791,2025-05-26,C0083,Monitor,Electronics,7,926.56,0,London,Online,Card,Completed
+ORD0792,2025-01-14,C0196,Notebook,Stationery,6,1214.9,10,Glasgow,Store,Card,Pending
+ORD0793,2025-12-05,C0063,Notebook,Stationery,6,619.66,0,Leeds,Online,Cash,Cancelled
+ORD0794,2025-06-22,C0044,Phone,Electronics,2,1303.8,0,London,Marketplace,Cash,Completed
+ORD0795,2025-05-17,C0006,Backpack,Accessories,7,853.37,5,Cardiff,Marketplace,Card,Completed
+ORD0796,2025-09-08,C0026,Pen Pack,Stationery,7,485.66,0,Leeds,Store,Bank Transfer,Cancelled
+ORD0797,2025-08-12,C0052,Notebook,Stationery,3,923.4,0,Cardiff,Marketplace,Card,Cancelled
+ORD0798,2025-10-21,C0103,Desk,Furniture,5,399.94,0,Leeds,Marketplace,Card,Returned
+ORD0799,2025-02-04,C0146,Monitor,Electronics,2,889.02,0,Cardiff,Store,PayPal,Completed
+ORD0800,2025-08-10,C0170,Phone,Electronics,5,758.45,0,Glasgow,Online,Bank Transfer,Pending
+ORD0801,2025-04-03,C0226,Chair,Furniture,8,1008.33,10,London,Marketplace,PayPal,Cancelled
+ORD0802,2025-08-28,C0069,Backpack,Accessories,4,992.23,20,Liverpool,Marketplace,Card,Cancelled
+ORD0803,2025-03-19,C0192,Desk,Furniture,6,695.34,0,Bristol,Store,Bank Transfer,Completed
+ORD0804,2025-05-27,C0166,Phone,Electronics,4,1269.41,0,Birmingham,Store,PayPal,Pending
+ORD0805,2025-05-06,C0205,Desk,Furniture,2,227.49,0,Bristol,Store,Bank Transfer,Cancelled
+ORD0806,2025-04-14,C0041,Pen Pack,Stationery,7,971.44,0,Bristol,Online,Card,Completed
+ORD0807,2025-09-06,C0201,Chair,Furniture,3,967.51,0,London,Online,Card,Completed
+ORD0808,2025-07-06,C0172,Monitor,Electronics,5,1301.16,5,Manchester,Store,PayPal,Completed
+ORD0809,2025-10-25,C0244,Phone,Electronics,2,784.37,20,Bristol,Store,Card,Completed
+ORD0810,2025-06-18,C0214,Monitor,Electronics,2,1160.47,0,Liverpool,Marketplace,PayPal,Pending
+ORD0811,2025-05-21,C0113,Desk,Furniture,3,162.9,0,Liverpool,Store,Card,Pending
+ORD0812,2025-06-12,C0140,Water Bottle,Accessories,6,1050.33,0,Liverpool,Store,PayPal,Completed
+ORD0813,2025-06-07,C0006,Headphones,Electronics,6,714.41,0,London,Marketplace,Card,Returned
+ORD0814,2025-11-24,C0246,Desk,Furniture,5,830.43,0,Glasgow,Marketplace,Card,Cancelled
+ORD0815,2025-05-11,C0078,Desk,Furniture,8,584.54,5,Manchester,Online,Cash,Completed
+ORD0816,2025-11-26,C0105,Headphones,Electronics,8,948.13,20,London,Store,Card,Pending
+ORD0817,2025-08-05,C0225,Backpack,Accessories,7,1389.97,0,Manchester,Online,Cash,Cancelled
+ORD0818,2025-10-08,C0189,Phone,Electronics,6,633.04,15,Glasgow,Store,Card,Completed
+ORD0819,2025-01-02,C0103,Headphones,Electronics,8,1187.16,0,Leeds,Marketplace,Cash,Completed
+ORD0820,2025-09-22,C0183,Monitor,Electronics,2,168.91,0,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0821,2025-05-14,C0045,Backpack,Accessories,8,1310.64,0,Glasgow,Store,PayPal,Completed
+ORD0822,2025-10-20,C0058,Pen Pack,Stationery,6,275.29,5,London,Online,PayPal,Completed
+ORD0823,2025-03-28,C0013,Backpack,Accessories,4,394.89,20,Liverpool,Marketplace,Bank Transfer,Cancelled
+ORD0824,2025-03-29,C0243,Chair,Furniture,3,136.32,0,Manchester,Online,Bank Transfer,Pending
+ORD0825,2025-04-08,C0243,Backpack,Accessories,2,339.05,0,Bristol,Store,Bank Transfer,Pending
+ORD0826,2025-04-21,C0211,Headphones,Electronics,7,1284.94,10,Bristol,Marketplace,PayPal,Pending
+ORD0827,2025-05-29,C0250,Headphones,Electronics,7,1189.32,0,Bristol,Online,Bank Transfer,Completed
+ORD0828,2025-03-10,C0224,Notebook,Stationery,8,131.35,5,Glasgow,Marketplace,Bank Transfer,Returned
+ORD0829,2025-11-02,C0066,Desk,Furniture,7,1063.55,15,Manchester,Online,Card,Completed
+ORD0830,2025-11-07,C0241,Notebook,Stationery,4,707.99,0,London,Online,Cash,Cancelled
+ORD0831,2025-12-10,C0095,Monitor,Electronics,7,455.85,5,Birmingham,Marketplace,Card,Cancelled
+ORD0832,2025-06-23,C0225,Headphones,Electronics,5,257.29,5,Cardiff,Online,Card,Completed
+ORD0833,2025-06-10,C0012,Water Bottle,Accessories,7,215.27,0,Birmingham,Store,Cash,Returned
+ORD0834,2025-11-10,C0213,Notebook,Stationery,7,426.54,0,Bristol,Marketplace,Cash,Pending
+ORD0835,2025-03-19,C0143,Headphones,Electronics,6,1106.09,5,Cardiff,Online,PayPal,Completed
+ORD0836,2025-05-14,C0042,Laptop,Electronics,4,277.16,5,Cardiff,Store,Card,Pending
+ORD0837,2025-10-15,C0125,Laptop,Electronics,8,536.71,15,Cardiff,Store,Card,Returned
+ORD0838,2025-05-26,C0047,Headphones,Electronics,2,526.36,0,Birmingham,Marketplace,Cash,Cancelled
+ORD0839,2025-09-27,C0197,Monitor,Electronics,4,876.57,0,Birmingham,Store,Card,Completed
+ORD0840,2025-05-26,C0175,Backpack,Accessories,2,1331.39,0,Manchester,Store,Cash,Cancelled
+ORD0841,2025-08-24,C0213,Phone,Electronics,6,233.2,0,Cardiff,Store,Cash,Cancelled
+ORD0842,2025-11-15,C0244,Laptop,Electronics,6,1454.75,15,Cardiff,Store,PayPal,Completed
+ORD0843,2025-02-06,C0141,Laptop,Electronics,5,486.79,0,Liverpool,Online,Bank Transfer,Completed
+ORD0844,2025-07-24,C0023,Headphones,Electronics,4,1447.68,20,London,Online,PayPal,Pending
+ORD0845,2025-03-20,C0031,Pen Pack,Stationery,5,971.81,15,Bristol,Store,Bank Transfer,Returned
+ORD0846,2025-07-08,C0132,Chair,Furniture,3,540.49,0,Leeds,Store,Bank Transfer,Pending
+ORD0847,2025-02-16,C0194,Backpack,Accessories,5,845.9,5,Liverpool,Store,PayPal,Pending
+ORD0848,2025-08-26,C0174,Pen Pack,Stationery,2,63.54,0,Leeds,Marketplace,PayPal,Pending
+ORD0849,2025-02-10,C0233,Water Bottle,Accessories,2,438.18,5,Cardiff,Store,PayPal,Completed
+ORD0850,2025-10-19,C0013,Chair,Furniture,4,786.07,0,Manchester,Online,Card,Cancelled
+ORD0851,2025-10-19,C0209,Pen Pack,Stationery,7,144.44,15,Bristol,Store,Cash,Cancelled
+ORD0852,2025-08-25,C0046,Phone,Electronics,1,173.56,15,Birmingham,Store,Card,Completed
+ORD0853,2025-08-21,C0194,Pen Pack,Stationery,5,472.98,15,Cardiff,Marketplace,Cash,Completed
+ORD0854,2025-11-06,C0067,Headphones,Electronics,4,280.08,15,Manchester,Store,Card,Completed
+ORD0855,2025-09-02,C0118,Pen Pack,Stationery,2,22.92,15,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0856,2025-12-12,C0102,Monitor,Electronics,6,1036.92,15,Bristol,Online,PayPal,Completed
+ORD0857,2025-12-23,C0249,Laptop,Electronics,4,170.53,0,Leeds,Online,PayPal,Pending
+ORD0858,2025-10-03,C0049,Headphones,Electronics,4,655.38,15,Manchester,Store,Bank Transfer,Completed
+ORD0859,2025-03-20,C0190,Backpack,Accessories,7,35.66,0,Cardiff,Store,Bank Transfer,Completed
+ORD0860,2025-07-20,C0014,Backpack,Accessories,4,304.4,10,Glasgow,Online,Card,Returned
+ORD0861,2025-10-24,C0153,Pen Pack,Stationery,7,1273.38,15,Bristol,Online,Bank Transfer,Pending
+ORD0862,2025-09-28,C0005,Backpack,Accessories,8,350.16,0,Liverpool,Marketplace,Cash,Cancelled
+ORD0863,2025-08-31,C0030,Phone,Electronics,5,1339.64,5,Cardiff,Marketplace,Cash,Pending
+ORD0864,2025-04-09,C0121,Pen Pack,Stationery,1,244.52,15,Glasgow,Store,PayPal,Cancelled
+ORD0865,2025-12-03,C0120,Desk,Furniture,6,1382.84,20,Birmingham,Store,Bank Transfer,Pending
+ORD0866,2025-03-24,C0160,Notebook,Stationery,8,1200.23,20,Leeds,Store,Card,Returned
+ORD0867,2025-11-07,C0126,Backpack,Accessories,3,262.42,0,Manchester,Store,Bank Transfer,Completed
+ORD0868,2025-07-03,C0226,Desk,Furniture,4,836.58,0,Bristol,Store,PayPal,Completed
+ORD0869,2025-08-09,C0030,Water Bottle,Accessories,1,1210.8,0,Leeds,Online,PayPal,Pending
+ORD0870,2025-01-24,C0198,Chair,Furniture,6,1177.97,20,Bristol,Online,Card,Returned
+ORD0871,2025-02-26,C0250,Laptop,Electronics,8,1199.08,20,Manchester,Marketplace,Card,Cancelled
+ORD0872,2025-04-16,C0234,Laptop,Electronics,2,253.07,0,Glasgow,Online,Cash,Returned
+ORD0873,2025-03-20,C0166,Backpack,Accessories,8,1099.63,0,Glasgow,Store,PayPal,Completed
+ORD0874,2025-01-04,C0063,Desk,Furniture,8,1454.55,20,Cardiff,Store,Cash,Cancelled
+ORD0875,2025-08-01,C0093,Headphones,Electronics,2,401.23,15,Leeds,Online,Bank Transfer,Completed
+ORD0876,2025-08-23,C0244,Headphones,Electronics,7,621.87,5,Glasgow,Online,Bank Transfer,Completed
+ORD0877,2025-07-25,C0198,Laptop,Electronics,2,129.91,0,Birmingham,Store,Card,Pending
+ORD0878,2025-11-20,C0183,Laptop,Electronics,3,1354.06,0,Bristol,Store,Bank Transfer,Returned
+ORD0879,2025-06-26,C0003,Water Bottle,Accessories,5,1083.16,0,Bristol,Marketplace,PayPal,Returned
+ORD0880,2025-11-16,C0202,Pen Pack,Stationery,8,966.89,10,Cardiff,Marketplace,Cash,Returned
+ORD0881,2025-01-19,C0138,Pen Pack,Stationery,4,1321.82,0,Glasgow,Store,PayPal,Cancelled
+ORD0882,2025-10-10,C0080,Water Bottle,Accessories,5,322.96,10,Glasgow,Marketplace,PayPal,Completed
+ORD0883,2025-06-05,C0186,Laptop,Electronics,5,364.29,20,Liverpool,Marketplace,Card,Returned
+ORD0884,2025-07-01,C0032,Laptop,Electronics,6,391.86,10,London,Marketplace,Card,Pending
+ORD0885,2025-10-25,C0145,Chair,Furniture,1,681.36,0,Leeds,Store,Cash,Completed
+ORD0886,2025-05-07,C0027,Monitor,Electronics,3,1072.38,10,Glasgow,Marketplace,PayPal,Completed
+ORD0887,2025-07-30,C0021,Backpack,Accessories,2,222.39,5,Manchester,Online,Bank Transfer,Completed
+ORD0888,2025-12-13,C0135,Backpack,Accessories,4,670.91,0,Liverpool,Marketplace,Bank Transfer,Completed
+ORD0889,2025-12-19,C0239,Monitor,Electronics,8,955.78,5,Cardiff,Marketplace,Bank Transfer,Completed
+ORD0890,2025-03-08,C0248,Headphones,Electronics,3,728.69,5,Manchester,Marketplace,PayPal,Pending
+ORD0891,2025-07-09,C0236,Backpack,Accessories,1,1120.5,10,Manchester,Marketplace,Bank Transfer,Completed
+ORD0892,2025-09-25,C0040,Phone,Electronics,6,858.93,0,Manchester,Store,Cash,Completed
+ORD0893,2025-03-15,C0037,Chair,Furniture,5,730.43,20,Liverpool,Online,Cash,Completed
+ORD0894,2025-01-02,C0032,Desk,Furniture,3,1229.23,5,Glasgow,Online,Card,Pending
+ORD0895,2025-07-13,C0122,Backpack,Accessories,5,849.95,0,Birmingham,Online,Bank Transfer,Pending
+ORD0896,2025-02-15,C0205,Backpack,Accessories,3,1299.92,0,Liverpool,Store,PayPal,Pending
+ORD0897,2025-05-23,C0166,Notebook,Stationery,1,1437.24,5,Manchester,Online,Card,Cancelled
+ORD0898,2025-04-09,C0245,Chair,Furniture,2,966.94,0,London,Marketplace,PayPal,Pending
+ORD0899,2025-04-03,C0247,Water Bottle,Accessories,1,183.06,10,London,Store,PayPal,Completed
+ORD0900,2025-11-07,C0083,Monitor,Electronics,8,129.72,10,Liverpool,Marketplace,Card,Pending
+ORD0901,2025-01-13,C0221,Laptop,Electronics,6,657.22,5,Glasgow,Store,Cash,Completed
+ORD0902,2025-03-15,C0047,Phone,Electronics,2,814.04,0,Bristol,Online,PayPal,Completed
+ORD0903,2025-04-03,C0007,Pen Pack,Stationery,3,91.19,0,London,Store,Bank Transfer,Completed
+ORD0904,2025-05-13,C0097,Notebook,Stationery,3,621.0,0,Manchester,Online,PayPal,Completed
+ORD0905,2025-09-16,C0099,Monitor,Electronics,4,740.99,20,Manchester,Store,Card,Completed
+ORD0906,2025-07-28,C0163,Backpack,Accessories,7,100.99,0,Leeds,Online,Cash,Cancelled
+ORD0907,2025-11-30,C0202,Monitor,Electronics,2,371.74,10,Birmingham,Store,Bank Transfer,Pending
+ORD0908,2025-07-11,C0139,Phone,Electronics,4,1174.97,0,Birmingham,Online,Bank Transfer,Cancelled
+ORD0909,2025-11-14,C0075,Backpack,Accessories,1,4.5,5,Birmingham,Online,Card,Pending
+ORD0910,2025-06-29,C0216,Chair,Furniture,5,1259.71,5,Leeds,Marketplace,Cash,Completed
+ORD0911,2025-12-24,C0032,Headphones,Electronics,2,453.06,5,Birmingham,Marketplace,Cash,Pending
+ORD0912,2025-11-22,C0067,Desk,Furniture,6,1326.25,0,Cardiff,Store,PayPal,Returned
+ORD0913,2025-06-18,C0005,Notebook,Stationery,6,318.3,10,Birmingham,Marketplace,Card,Cancelled
+ORD0914,2025-03-30,C0106,Backpack,Accessories,1,1352.46,15,Cardiff,Store,Card,Returned
+ORD0915,2025-12-10,C0114,Phone,Electronics,1,1339.18,20,Manchester,Store,Bank Transfer,Cancelled
+ORD0916,2025-12-23,C0003,Notebook,Stationery,7,268.25,20,Manchester,Store,Cash,Completed
+ORD0917,2025-05-24,C0175,Backpack,Accessories,1,334.62,0,Glasgow,Online,Card,Cancelled
+ORD0918,2025-07-05,C0010,Chair,Furniture,4,353.68,5,Bristol,Store,PayPal,Completed
+ORD0919,2025-10-19,C0129,Desk,Furniture,7,169.09,0,Cardiff,Online,PayPal,Returned
+ORD0920,2025-02-03,C0033,Monitor,Electronics,3,100.84,0,Bristol,Marketplace,PayPal,Cancelled
+ORD0921,2025-12-21,C0174,Chair,Furniture,4,1271.96,0,Bristol,Marketplace,Bank Transfer,Completed
+ORD0922,2025-08-10,C0217,Pen Pack,Stationery,1,1281.23,0,Liverpool,Store,Card,Returned
+ORD0923,2025-01-23,C0227,Water Bottle,Accessories,8,744.88,10,Leeds,Online,Cash,Pending
+ORD0924,2025-04-10,C0086,Water Bottle,Accessories,8,476.41,5,Manchester,Marketplace,Card,Returned
+ORD0925,2025-04-11,C0043,Desk,Furniture,7,1436.79,0,Glasgow,Store,Card,Returned
+ORD0926,2025-01-13,C0152,Phone,Electronics,1,721.51,20,Glasgow,Store,PayPal,Completed
+ORD0927,2025-01-28,C0211,Backpack,Accessories,4,1438.33,20,Glasgow,Marketplace,PayPal,Completed
+ORD0928,2025-08-17,C0149,Monitor,Electronics,8,1146.86,15,Manchester,Online,Card,Completed
+ORD0929,2025-02-03,C0201,Pen Pack,Stationery,6,1335.46,15,Birmingham,Online,Bank Transfer,Completed
+ORD0930,2025-01-29,C0144,Chair,Furniture,7,101.49,15,London,Store,Bank Transfer,Pending
+ORD0931,2025-12-04,C0160,Phone,Electronics,7,351.97,10,London,Store,Bank Transfer,Pending
+ORD0932,2025-01-14,C0117,Pen Pack,Stationery,2,511.41,15,Glasgow,Marketplace,PayPal,Completed
+ORD0933,2025-10-31,C0203,Phone,Electronics,1,893.98,0,Leeds,Marketplace,PayPal,Returned
+ORD0934,2025-11-14,C0114,Water Bottle,Accessories,5,535.02,5,Birmingham,Online,PayPal,Completed
+ORD0935,2025-09-20,C0246,Laptop,Electronics,3,469.57,5,Glasgow,Store,PayPal,Completed
+ORD0936,2025-07-08,C0249,Backpack,Accessories,5,906.18,0,London,Marketplace,PayPal,Completed
+ORD0937,2025-04-13,C0164,Desk,Furniture,1,634.83,0,Leeds,Online,Cash,Completed
+ORD0938,2025-10-24,C0145,Backpack,Accessories,8,900.84,0,Glasgow,Marketplace,Cash,Pending
+ORD0939,2025-01-22,C0127,Notebook,Stationery,3,159.96,20,Leeds,Online,PayPal,Returned
+ORD0940,2025-09-04,C0189,Desk,Furniture,8,937.01,0,Glasgow,Marketplace,Bank Transfer,Completed
+ORD0941,2025-07-05,C0003,Pen Pack,Stationery,3,1239.65,0,Manchester,Store,Card,Cancelled
+ORD0942,2025-11-20,C0150,Phone,Electronics,3,437.99,0,Glasgow,Online,Card,Completed
+ORD0943,2025-03-31,C0087,Desk,Furniture,5,263.7,0,Leeds,Online,PayPal,Completed
+ORD0944,2025-12-13,C0036,Headphones,Electronics,5,1366.24,0,Liverpool,Marketplace,Card,Completed
+ORD0945,2025-07-10,C0170,Desk,Furniture,5,685.94,0,Birmingham,Marketplace,Bank Transfer,Returned
+ORD0946,2025-04-08,C0050,Phone,Electronics,2,219.22,0,Liverpool,Marketplace,Cash,Completed
+ORD0947,2025-01-24,C0196,Monitor,Electronics,7,1465.54,0,Leeds,Marketplace,Cash,Completed
+ORD0948,2025-05-24,C0224,Notebook,Stationery,4,82.73,20,Birmingham,Marketplace,Bank Transfer,Completed
+ORD0949,2025-02-03,C0043,Phone,Electronics,8,1187.12,10,Liverpool,Marketplace,Cash,Pending
+ORD0950,2025-07-11,C0135,Water Bottle,Accessories,8,270.96,15,Cardiff,Marketplace,Bank Transfer,Pending
+ORD0951,2025-10-26,C0167,Chair,Furniture,7,958.24,20,London,Online,PayPal,Completed
+ORD0952,2025-08-06,C0228,Backpack,Accessories,4,595.66,0,Liverpool,Marketplace,PayPal,Completed
+ORD0953,2025-06-01,C0114,Chair,Furniture,2,204.09,0,Glasgow,Online,Card,Pending
+ORD0954,2025-08-10,C0105,Water Bottle,Accessories,6,640.88,5,Glasgow,Store,Cash,Completed
+ORD0955,2025-05-16,C0166,Pen Pack,Stationery,1,271.81,0,Manchester,Store,Card,Completed
+ORD0956,2025-02-20,C0031,Water Bottle,Accessories,2,1179.45,0,Manchester,Store,Card,Cancelled
+ORD0957,2025-05-09,C0078,Desk,Furniture,6,297.38,0,Bristol,Online,PayPal,Returned
+ORD0958,2025-05-25,C0211,Water Bottle,Accessories,5,15.78,0,Glasgow,Store,Bank Transfer,Cancelled
+ORD0959,2025-03-18,C0222,Laptop,Electronics,8,982.17,20,Liverpool,Online,PayPal,Returned
+ORD0960,2025-10-10,C0194,Desk,Furniture,8,352.88,10,Cardiff,Marketplace,Bank Transfer,Completed
+ORD0961,2025-12-24,C0107,Phone,Electronics,6,1269.17,5,Leeds,Store,Bank Transfer,Cancelled
+ORD0962,2025-03-07,C0079,Laptop,Electronics,6,211.01,20,London,Store,Cash,Completed
+ORD0963,2025-07-26,C0196,Desk,Furniture,7,640.3,20,Bristol,Store,Card,Cancelled
+ORD0964,2025-10-18,C0162,Laptop,Electronics,3,233.08,0,Liverpool,Store,PayPal,Pending
+ORD0965,2025-06-18,C0146,Phone,Electronics,7,284.94,0,Cardiff,Marketplace,Cash,Completed
+ORD0966,2025-01-17,C0212,Headphones,Electronics,2,1013.3,0,Cardiff,Online,PayPal,Completed
+ORD0967,2025-05-30,C0169,Phone,Electronics,7,427.87,0,Manchester,Store,Card,Completed
+ORD0968,2025-07-30,C0101,Water Bottle,Accessories,1,260.22,20,Birmingham,Online,PayPal,Cancelled
+ORD0969,2025-04-16,C0034,Pen Pack,Stationery,8,1115.48,5,Leeds,Store,Bank Transfer,Returned
+ORD0970,2025-10-28,C0052,Backpack,Accessories,3,906.75,0,Cardiff,Store,PayPal,Completed
+ORD0971,2025-11-06,C0207,Headphones,Electronics,8,98.76,5,Leeds,Marketplace,Cash,Cancelled
+ORD0972,2025-02-16,C0074,Backpack,Accessories,8,695.66,0,Cardiff,Store,Cash,Pending
+ORD0973,2025-11-13,C0188,Monitor,Electronics,3,624.33,0,Liverpool,Store,Bank Transfer,Returned
+ORD0974,2025-05-03,C0227,Headphones,Electronics,2,592.15,0,Birmingham,Store,Cash,Returned
+ORD0975,2025-10-11,C0032,Phone,Electronics,4,1363.38,5,Glasgow,Online,Card,Cancelled
+ORD0976,2025-04-17,C0130,Notebook,Stationery,7,678.05,0,London,Store,Card,Completed
+ORD0977,2025-04-10,C0102,Backpack,Accessories,7,517.46,5,London,Online,Cash,Completed
+ORD0978,2025-09-06,C0119,Headphones,Electronics,6,1006.43,5,Manchester,Online,PayPal,Returned
+ORD0979,2025-03-24,C0044,Backpack,Accessories,3,707.77,0,London,Marketplace,Card,Completed
+ORD0980,2025-03-28,C0020,Chair,Furniture,2,803.38,5,London,Marketplace,Cash,Completed
+ORD0981,2025-01-18,C0229,Backpack,Accessories,6,269.38,15,Leeds,Store,Card,Returned
+ORD0982,2025-08-16,C0014,Water Bottle,Accessories,2,587.76,0,London,Online,Bank Transfer,Completed
+ORD0983,2025-02-16,C0005,Desk,Furniture,6,1363.41,0,Liverpool,Online,Card,Completed
+ORD0984,2025-12-07,C0043,Desk,Furniture,2,333.19,0,Birmingham,Online,Bank Transfer,Cancelled
+ORD0985,2025-04-08,C0160,Phone,Electronics,6,486.05,15,Leeds,Marketplace,Bank Transfer,Pending
+ORD0986,2025-06-15,C0045,Phone,Electronics,4,323.03,0,London,Store,Cash,Completed
+ORD0987,2025-12-03,C0209,Pen Pack,Stationery,4,689.79,0,Bristol,Marketplace,Cash,Completed
+ORD0988,2025-11-03,C0128,Phone,Electronics,4,618.41,20,Manchester,Marketplace,PayPal,Completed
+ORD0989,2025-07-18,C0174,Phone,Electronics,6,1472.18,15,Birmingham,Store,PayPal,Returned
+ORD0990,2025-11-08,C0234,Notebook,Stationery,8,104.07,0,Cardiff,Store,PayPal,Cancelled
+ORD0991,2025-03-05,C0080,Monitor,Electronics,1,351.21,10,Leeds,Marketplace,Bank Transfer,Completed
+ORD0992,2025-09-13,C0076,Monitor,Electronics,2,92.7,0,Leeds,Online,Bank Transfer,Completed
+ORD0993,2025-08-16,C0190,Laptop,Electronics,4,1385.34,10,Glasgow,Online,Cash,Completed
+ORD0994,2025-01-13,C0059,Laptop,Electronics,7,973.13,0,Glasgow,Store,PayPal,Completed
+ORD0995,2025-05-08,C0206,Water Bottle,Accessories,1,1360.23,15,Leeds,Marketplace,Bank Transfer,Cancelled
+ORD0996,2025-02-03,C0223,Notebook,Stationery,3,665.21,0,Cardiff,Online,PayPal,Completed
+ORD0997,2025-10-31,C0141,Headphones,Electronics,4,190.96,0,Leeds,Online,Card,Pending
+ORD0998,2025-05-06,C0109,Backpack,Accessories,5,248.75,0,Birmingham,Marketplace,PayPal,Completed
+ORD0999,2025-05-20,C0221,Chair,Furniture,8,1451.69,0,Cardiff,Online,Cash,Pending
+ORD1000,2025-09-16,C0157,Pen Pack,Stationery,3,707.66,5,Liverpool,Online,Bank Transfer,Completed
