@@ -307,5 +307,36 @@ table( sales$Product )
 #Completed orders =	table(sales$OrderStatus)
 #Least popular product =	table(sales$Product)
 
-table( sales$OrderStatus)
+#LESSON 13: SALES REVENUE ANALYSIS
 
+#3. Create a new revenue column
+sales$Revenue <- sales$Quantity * sales$UnitPrice
+sales$Revenue
+head(sales)
+tail(sales)
+
+#5. Calculate total revenue
+sum(sales$Revenue)
+
+#6. Calculate average order revenue
+mean(sales$Revenue)
+
+#7. Find the highest order revenue
+max(sales$Revenue)
+#8. Find the lowest order revenue
+min(sales$Revenue)
+
+#LESSON 14: REVENUE AFTER DISCOUNT
+#Step 1: Calculate original revenue
+sales$Revenue <- sales$UnitPrice * sales$Quantity
+sales$Revenue
+
+#Step 2: Calculate revenue after discount
+sales$FinalRevenue <- sales$Revenue * ( 1 - sales$DiscountPct /100)
+sales$FinalRevenue
+
+#Step 3: Calculate total revenue after discounts
+sum(sales$FinalRevenue)
+
+mean(sales$FinalRevenue)
+max(sales$FinalRevenue)
