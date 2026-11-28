@@ -340,3 +340,189 @@ sum(sales$FinalRevenue)
 
 mean(sales$FinalRevenue)
 max(sales$FinalRevenue)
+
+#===============================================================
+#   DAY - 2 : R-STUDIO PRACTICE - 28/NOVEMBER/2026
+#===============================================================
+
+#SECTION 1: BASIC CALCULATIONS
+
+25 + 35
+100 - 45
+12*8
+100/4
+3^3
+
+#LESSON 2: VARIABLES
+
+student <- "Ganesh"
+age <- 27
+marks <- 90
+total <- marks + age
+total
+
+#LESSON 2: VARIABLES
+
+#Data type	Example	Meaning
+#Numeric	50	Numbers
+#Integer	50L	Whole numbers
+#Character	"London"	Text
+#Logical	TRUE	True or false
+
+#LESSON 4: DATA FRAMES
+
+products <- data.frame( 
+  Product = c("Laptop", "Phone", "Tablet" ), 
+  Price = c( 800, 500, 300),
+  Quantity = c(2,3,4)
+  )
+products
+
+#LESSON 5: SELECTING ROWS AND COLUMNS
+
+products[1,]
+products[,2]
+products[3,]
+products[2,]
+products[3,2]
+products$price
+products$Price
+products$Quantity
+
+#Difference between brackets
+#Symbol	Purpose
+#[ ]	Select data
+#( )	Execute functions
+#{ }	Group multiple commands
+
+#LESSON 6: FILTERING DATA
+
+#Operator	Meaning
+#==	Equal to
+#>	Greater than
+#Less than
+#>=	Greater than or equal
+#<=	Less than or equal
+#!=	Not equal
+
+products[products$Cost>400,]
+products[products$Price>400,]
+products[products$Price<500,]
+products[products$Quantity==3,]
+products[products>2,]
+products[products$Quantity>2]
+products[products$Quantity>2,]
+
+#LESSON 7: STATISTICAL FUNCTIONS
+
+#Function	Purpose
+#sum()	Total
+#mean()	Average
+#median()	Middle value
+#max()	Highest
+#min()	Lowest
+
+#Create a vector:
+numbers <- c(10,20,30,40,50)
+numbers
+sum(numbers)
+mean(numbers)
+median(numbers)
+max(numbers)
+min(numbers)
+
+#LESSON 8: DATA VISUALISATION
+
+#1. Bar chart
+
+barplot(products$Price)
+
+#2. Pie chart
+
+pie(products$Quantity)
+
+#3. Histogram
+
+hist(products$Price)
+
+#Add titles and colours
+
+barplot (
+  products$Price,
+  names.arg = products$Product,
+  main = "Product Price",
+  xlab = "Products",
+  ylab = "Price",
+  col = "blue"
+)
+
+#Important graph arguments
+
+#Argument	Meaning
+#main	Graph title
+#xlab	X-axis title
+#ylab	Y-axis title
+#col	Colour
+#names.arg	Names below bars
+
+#LESSON 9: SORTING DATA
+
+#Ascending order
+
+products[order(products$Price),]
+products[order(products$Price,increasing = TRUE),]
+products[order(products$Price),]
+
+#Descending order
+
+products[order(products$Price, decreasing = TRUE),]
+
+#LESSON 10: IMPORTING CSV FILES
+
+#Import a CSV file
+
+sales <- read.csv(file.choose())
+
+#Save a CSV file
+
+write.csv(sales, "sales.csv",row.names = FALSE)
+
+#Important commands
+
+#Command	Purpose
+#read.csv()	Import CSV
+#write.csv()	Export CSV
+#file.choose()	Select a file
+#View()	View dataset
+#head()	First six rows
+#tail()	Last six rows
+#str()	Dataset structure
+#summary()	Statistical summary
+#nrow()	Count rows
+#ncol()	Count columns
+#colnames()	Display column names
+
+write.csv(students)
+
+write.csv(products)
+head(products)
+ncol(products)
+nrow(products)
+
+#LESSON 11: UNIQUE VALUES AND COUNTING
+
+#1. Display unique products
+
+unique(sales$Product)
+unique(products)
+
+#2. Count unique products
+
+length(unique(sales$Product))
+
+length(unique(products$Quantity))
+
+#3. Count orders per product
+
+table(sales$Product)
+table(products$Product,Quantity)
