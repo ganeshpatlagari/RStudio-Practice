@@ -526,3 +526,57 @@ length(unique(products$Quantity))
 
 table(sales$Product)
 table(products$Product,Quantity)
+
+#4. Count orders by region
+
+table(sales$region)
+table(sales$Region)
+
+#5. Count order statuses
+
+table(sales$OrderStatus)
+
+#LESSON 12: SALES REVENUE
+
+#Create a revenue column
+
+sales$Revenue <- sales$Quantity * sales$UnitPrice
+
+#Calculate total revenue
+
+sum(sales$Revenue)
+
+#Calculate average revenue
+
+mean(sales$Revenue)
+
+#Find highest revenue
+
+max(sales$Revenue)
+
+#Find lowest revenue
+
+min(sales$Revenue)
+
+#Question	  Answer
+
+#What is revenue?=Quantity × Unit Price
+#Multiplication operator =	*
+#Total revenue =	sum(sales$Revenue)
+#Average revenue =	mean(sales$Revenue)
+#Highest revenue =	max(sales$Revenue)
+
+#LESSON 13: REVENUE AFTER DISCOUNT
+
+#Example:
+  
+#Quantity: 4
+#Unit price: £150
+#Discount: 10%
+
+#Step 1: Original revenue
+
+
+
+
+
